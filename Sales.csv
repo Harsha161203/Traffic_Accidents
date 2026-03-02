@@ -1,0 +1,1001 @@
+accident_id,date,time,hours,month,area,vehicle_type,severity,severity_level,weather,day_type
+1,2024-02-24,20:36,20,2,Secunderabad,Auto,Major,2,Clear,Weekend
+2,2023-02-01,18:18,18,2,Dilsukhnagar,Auto,Major,2,Clear,Weekday
+3,2024-10-28,01:17,1,10,Ameerpet,Car,Minor,1,Rainy,Weekday
+4,2024-10-17,09:11,9,10,Gachibowli,Bike,Minor,1,Rainy,Weekday
+5,2023-05-23,01:50,1,5,"LB Nagar",Bus,Minor,1,Clear,Weekday
+6,2023-03-27,11:55,11,3,Gachibowli,Bus,Minor,1,Clear,Weekday
+7,2024-11-14,16:12,16,11,"Hitech City",Bike,Minor,1,Rainy,Weekday
+8,2024-01-30,04:07,4,1,Kukatpally,Bus,Minor,1,Clear,Weekday
+9,2024-02-23,08:16,8,2,Ameerpet,Bike,Minor,1,Clear,Weekday
+10,2024-08-31,00:00,0,8,Mehdipatnam,Auto,Major,2,Clear,Weekend
+11,2024-02-01,23:37,23,2,Kukatpally,Auto,Major,2,Clear,Weekday
+12,2023-11-27,21:41,21,11,Kukatpally,Bus,Major,2,Clear,Weekday
+13,2024-01-15,10:17,10,1,Mehdipatnam,Truck,Minor,1,Clear,Weekday
+14,2023-08-09,22:38,22,8,Gachibowli,Car,Major,2,Clear,Weekday
+15,2024-12-04,09:10,9,12,Gachibowli,Auto,Minor,1,Clear,Weekday
+16,2024-11-03,05:25,5,11,"LB Nagar",Car,Minor,1,Clear,Weekend
+17,2023-06-28,04:56,4,6,"LB Nagar",Truck,Major,2,Rainy,Weekday
+18,2024-08-14,02:23,2,8,Secunderabad,Truck,Minor,1,Rainy,Weekday
+19,2024-07-31,20:39,20,7,Kukatpally,Bike,Fatal,3,Clear,Weekday
+20,2024-01-24,15:57,15,1,"Hitech City",Auto,Minor,1,Rainy,Weekday
+21,2023-04-28,06:56,6,4,Madhapur,Truck,Major,2,Clear,Weekday
+22,2024-07-26,19:04,19,7,Mehdipatnam,Bus,Major,2,Clear,Weekday
+23,2023-09-17,02:47,2,9,Madhapur,Bike,Major,2,Fog,Weekend
+24,2023-03-03,16:54,16,3,Kukatpally,Truck,Major,2,Clear,Weekday
+25,2023-08-28,08:47,8,8,Kukatpally,Truck,Major,2,Clear,Weekday
+26,2023-06-08,15:17,15,6,"Hitech City",Car,Minor,1,Rainy,Weekday
+27,2024-02-24,05:17,5,2,Gachibowli,Car,Minor,1,Clear,Weekend
+28,2023-11-06,02:45,2,11,Mehdipatnam,Bike,Minor,1,Rainy,Weekday
+29,2024-05-31,00:24,0,5,Ameerpet,Car,Minor,1,Clear,Weekday
+30,2023-01-26,20:01,20,1,Gachibowli,Car,Minor,1,Rainy,Weekday
+31,2024-12-02,07:57,7,12,Gachibowli,Auto,Major,2,Clear,Weekday
+32,2023-02-11,17:46,17,2,Gachibowli,Bike,Major,2,Rainy,Weekend
+33,2023-06-12,17:02,17,6,Madhapur,Auto,Minor,1,Clear,Weekday
+34,2023-11-14,00:51,0,11,Secunderabad,Auto,Major,2,Clear,Weekday
+35,2023-03-24,15:55,15,3,Kukatpally,Bike,Minor,1,Clear,Weekday
+36,2023-07-28,01:36,1,7,Kukatpally,Truck,Fatal,3,Rainy,Weekday
+37,2024-07-20,05:18,5,7,Kukatpally,Truck,Minor,1,Clear,Weekend
+38,2023-10-19,05:38,5,10,Dilsukhnagar,Bus,Minor,1,Clear,Weekday
+39,2024-09-09,10:24,10,9,Kukatpally,Truck,Minor,1,Clear,Weekday
+40,2023-12-29,16:18,16,12,"Hitech City",Truck,Major,2,Clear,Weekday
+41,2023-12-16,14:32,14,12,Dilsukhnagar,Truck,Major,2,Clear,Weekend
+42,2023-06-17,21:39,21,6,Ameerpet,Bus,Minor,1,Rainy,Weekend
+43,2024-01-03,02:18,2,1,Gachibowli,Car,Major,2,Clear,Weekday
+44,2024-11-07,10:24,10,11,"LB Nagar",Truck,Minor,1,Clear,Weekday
+45,2023-11-05,15:01,15,11,"LB Nagar",Truck,Major,2,Clear,Weekend
+46,2023-06-27,18:23,18,6,Dilsukhnagar,Auto,Minor,1,Clear,Weekday
+47,2024-07-16,12:55,12,7,Dilsukhnagar,Bike,Major,2,Fog,Weekday
+48,2023-03-19,10:38,10,3,Mehdipatnam,Auto,Minor,1,Clear,Weekend
+49,2023-06-21,04:35,4,6,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+50,2023-10-13,12:14,12,10,Madhapur,Truck,Minor,1,Clear,Weekday
+51,2023-01-09,17:08,17,1,"LB Nagar",Bike,Minor,1,Clear,Weekday
+52,2023-09-23,05:36,5,9,Gachibowli,Bike,Minor,1,Rainy,Weekend
+53,2024-04-21,07:19,7,4,Gachibowli,Bike,Major,2,Clear,Weekend
+54,2023-11-22,03:39,3,11,Madhapur,Auto,Major,2,Clear,Weekday
+55,2024-10-19,10:25,10,10,Madhapur,Auto,Minor,1,Clear,Weekend
+56,2023-12-11,07:00,7,12,Ameerpet,Car,Minor,1,Clear,Weekday
+57,2023-01-17,16:31,16,1,Gachibowli,Truck,Major,2,Clear,Weekday
+58,2023-06-02,04:05,4,6,"LB Nagar",Truck,Minor,1,Clear,Weekday
+59,2023-07-07,10:34,10,7,"Hitech City",Truck,Major,2,Clear,Weekday
+60,2023-01-12,06:29,6,1,Ameerpet,Bus,Major,2,Clear,Weekday
+61,2023-07-22,08:36,8,7,"Hitech City",Truck,Minor,1,Fog,Weekend
+62,2023-07-07,19:15,19,7,Madhapur,Car,Minor,1,Clear,Weekday
+63,2023-06-18,11:19,11,6,Secunderabad,Auto,Minor,1,Clear,Weekend
+64,2023-06-08,01:22,1,6,Madhapur,Car,Minor,1,Clear,Weekday
+65,2023-05-16,05:58,5,5,Madhapur,Car,Minor,1,Clear,Weekday
+66,2023-02-09,21:14,21,2,Madhapur,Auto,Fatal,3,Clear,Weekday
+67,2024-06-18,08:03,8,6,Gachibowli,Auto,Major,2,Clear,Weekday
+68,2023-04-10,09:34,9,4,Madhapur,Car,Major,2,Clear,Weekday
+69,2023-01-05,01:15,1,1,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+70,2024-04-26,21:04,21,4,"Hitech City",Car,Minor,1,Clear,Weekday
+71,2023-06-18,00:08,0,6,Gachibowli,Bus,Minor,1,Fog,Weekend
+72,2023-10-11,00:50,0,10,Secunderabad,Car,Minor,1,Clear,Weekday
+73,2023-02-27,09:34,9,2,Kukatpally,Truck,Minor,1,Fog,Weekday
+74,2023-11-03,10:44,10,11,Madhapur,Auto,Minor,1,Clear,Weekday
+75,2024-07-06,11:14,11,7,Ameerpet,Car,Minor,1,Clear,Weekend
+76,2024-05-19,10:02,10,5,Gachibowli,Truck,Minor,1,Rainy,Weekend
+77,2023-02-15,15:50,15,2,"Hitech City",Auto,Major,2,Fog,Weekday
+78,2023-12-09,23:55,23,12,Dilsukhnagar,Car,Minor,1,Rainy,Weekend
+79,2024-04-10,16:13,16,4,Secunderabad,Car,Minor,1,Rainy,Weekday
+80,2023-12-12,21:04,21,12,Dilsukhnagar,Bike,Minor,1,Clear,Weekday
+81,2023-01-20,02:54,2,1,Ameerpet,Bike,Major,2,Clear,Weekday
+82,2024-01-14,14:37,14,1,"Hitech City",Auto,Fatal,3,Clear,Weekend
+83,2024-05-24,17:43,17,5,Kukatpally,Bike,Major,2,Clear,Weekday
+84,2023-12-04,12:19,12,12,Secunderabad,Car,Major,2,Clear,Weekday
+85,2023-01-03,20:49,20,1,Secunderabad,Bike,Minor,1,Clear,Weekday
+86,2024-04-28,06:11,6,4,"LB Nagar",Bus,Fatal,3,Rainy,Weekend
+87,2023-11-07,23:04,23,11,Mehdipatnam,Bus,Major,2,Rainy,Weekday
+88,2023-11-27,06:00,6,11,Kukatpally,Auto,Major,2,Clear,Weekday
+89,2023-01-15,10:54,10,1,Secunderabad,Bike,Minor,1,Clear,Weekend
+90,2023-07-14,08:02,8,7,Madhapur,Car,Minor,1,Clear,Weekday
+91,2024-12-12,02:28,2,12,Gachibowli,Car,Major,2,Rainy,Weekday
+92,2024-12-24,10:37,10,12,Kukatpally,Truck,Minor,1,Clear,Weekday
+93,2023-11-25,09:31,9,11,"Hitech City",Bike,Major,2,Rainy,Weekend
+94,2023-06-18,05:24,5,6,Secunderabad,Bus,Minor,1,Clear,Weekend
+95,2024-06-19,22:53,22,6,Madhapur,Car,Major,2,Clear,Weekday
+96,2024-10-16,10:17,10,10,"LB Nagar",Auto,Major,2,Clear,Weekday
+97,2024-04-19,08:30,8,4,Kukatpally,Truck,Major,2,Clear,Weekday
+98,2023-01-30,00:31,0,1,Mehdipatnam,Auto,Major,2,Rainy,Weekday
+99,2023-10-13,06:39,6,10,Mehdipatnam,Car,Major,2,Clear,Weekday
+100,2023-06-20,03:10,3,6,Mehdipatnam,Car,Minor,1,Clear,Weekday
+101,2024-11-12,23:40,23,11,"Hitech City",Auto,Minor,1,Clear,Weekday
+102,2023-02-10,23:21,23,2,Ameerpet,Truck,Major,2,Clear,Weekday
+103,2024-08-06,15:57,15,8,Gachibowli,Bike,Major,2,Clear,Weekday
+104,2024-06-14,08:55,8,6,"LB Nagar",Bus,Minor,1,Rainy,Weekday
+105,2023-11-13,08:24,8,11,"Hitech City",Bike,Minor,1,Clear,Weekday
+106,2023-12-19,11:32,11,12,Madhapur,Car,Major,2,Clear,Weekday
+107,2024-05-20,12:59,12,5,Mehdipatnam,Bus,Minor,1,Clear,Weekday
+108,2024-01-09,14:48,14,1,Secunderabad,Auto,Minor,1,Clear,Weekday
+109,2023-02-04,11:22,11,2,Secunderabad,Bus,Minor,1,Clear,Weekend
+110,2023-01-04,17:21,17,1,"Hitech City",Bus,Fatal,3,Clear,Weekday
+111,2024-09-20,20:58,20,9,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+112,2023-10-18,20:39,20,10,Secunderabad,Car,Minor,1,Fog,Weekday
+113,2024-09-09,04:34,4,9,Kukatpally,Truck,Minor,1,Clear,Weekday
+114,2023-03-13,08:09,8,3,"Hitech City",Bike,Minor,1,Clear,Weekday
+115,2024-04-23,00:15,0,4,Madhapur,Bus,Minor,1,Clear,Weekday
+116,2023-01-09,00:53,0,1,Mehdipatnam,Car,Major,2,Clear,Weekday
+117,2024-05-12,05:34,5,5,Mehdipatnam,Bus,Major,2,Fog,Weekend
+118,2023-03-11,15:08,15,3,"Hitech City",Bus,Minor,1,Clear,Weekend
+119,2024-12-13,12:34,12,12,Secunderabad,Truck,Minor,1,Clear,Weekday
+120,2023-01-14,14:11,14,1,Ameerpet,Bus,Minor,1,Clear,Weekend
+121,2023-03-18,17:00,17,3,Madhapur,Auto,Fatal,3,Clear,Weekend
+122,2023-04-08,02:04,2,4,"Hitech City",Car,Fatal,3,Clear,Weekend
+123,2023-07-18,20:21,20,7,"Hitech City",Truck,Fatal,3,Clear,Weekday
+124,2023-03-29,06:49,6,3,"LB Nagar",Car,Major,2,Fog,Weekday
+125,2024-01-27,18:22,18,1,Secunderabad,Bus,Minor,1,Clear,Weekend
+126,2023-04-26,12:23,12,4,Ameerpet,Truck,Minor,1,Clear,Weekday
+127,2024-11-14,12:26,12,11,Secunderabad,Truck,Minor,1,Clear,Weekday
+128,2024-08-13,04:02,4,8,"LB Nagar",Car,Major,2,Rainy,Weekday
+129,2023-12-26,18:42,18,12,"Hitech City",Bike,Minor,1,Clear,Weekday
+130,2023-04-28,04:15,4,4,Mehdipatnam,Truck,Minor,1,Clear,Weekday
+131,2023-05-05,10:00,10,5,Gachibowli,Truck,Major,2,Clear,Weekday
+132,2023-11-27,22:44,22,11,"LB Nagar",Bus,Major,2,Clear,Weekday
+133,2023-10-03,21:33,21,10,Dilsukhnagar,Bike,Minor,1,Rainy,Weekday
+134,2024-09-11,12:37,12,9,Secunderabad,Bike,Minor,1,Clear,Weekday
+135,2023-10-02,18:05,18,10,Mehdipatnam,Auto,Major,2,Clear,Weekday
+136,2023-04-19,00:28,0,4,Gachibowli,Bus,Minor,1,Clear,Weekday
+137,2023-06-07,14:31,14,6,"Hitech City",Truck,Minor,1,Rainy,Weekday
+138,2024-09-02,23:29,23,9,"LB Nagar",Auto,Fatal,3,Clear,Weekday
+139,2023-10-21,11:52,11,10,Secunderabad,Truck,Major,2,Clear,Weekend
+140,2024-09-08,10:51,10,9,"LB Nagar",Auto,Major,2,Clear,Weekend
+141,2024-12-12,20:44,20,12,Madhapur,Bus,Minor,1,Rainy,Weekday
+142,2024-01-11,16:39,16,1,Ameerpet,Car,Minor,1,Clear,Weekday
+143,2023-07-17,10:07,10,7,"LB Nagar",Truck,Fatal,3,Clear,Weekday
+144,2023-01-07,04:03,4,1,"LB Nagar",Auto,Minor,1,Clear,Weekend
+145,2023-03-15,18:53,18,3,"Hitech City",Auto,Minor,1,Clear,Weekday
+146,2023-10-22,14:26,14,10,Madhapur,Auto,Fatal,3,Clear,Weekend
+147,2024-03-31,18:50,18,3,Madhapur,Car,Minor,1,Clear,Weekend
+148,2024-09-07,19:48,19,9,Secunderabad,Truck,Fatal,3,Clear,Weekend
+149,2023-08-09,03:41,3,8,"LB Nagar",Car,Minor,1,Rainy,Weekday
+150,2023-08-27,08:40,8,8,Dilsukhnagar,Bus,Fatal,3,Rainy,Weekend
+151,2023-11-19,17:24,17,11,Gachibowli,Auto,Fatal,3,Clear,Weekend
+152,2024-12-03,11:38,11,12,"Hitech City",Car,Minor,1,Fog,Weekday
+153,2024-11-05,12:04,12,11,"LB Nagar",Car,Minor,1,Clear,Weekday
+154,2024-11-03,06:24,6,11,Kukatpally,Auto,Major,2,Clear,Weekend
+155,2023-09-02,08:58,8,9,Secunderabad,Truck,Minor,1,Clear,Weekend
+156,2023-08-24,04:41,4,8,Secunderabad,Bus,Major,2,Clear,Weekday
+157,2024-11-10,10:18,10,11,Ameerpet,Car,Minor,1,Clear,Weekend
+158,2024-10-29,21:01,21,10,"Hitech City",Bus,Minor,1,Clear,Weekday
+159,2023-08-29,06:25,6,8,Madhapur,Auto,Minor,1,Clear,Weekday
+160,2023-07-22,14:11,14,7,"Hitech City",Auto,Fatal,3,Clear,Weekend
+161,2023-08-17,11:56,11,8,Ameerpet,Bike,Minor,1,Rainy,Weekday
+162,2024-04-18,13:51,13,4,Secunderabad,Bus,Minor,1,Rainy,Weekday
+163,2023-03-03,20:09,20,3,Ameerpet,Car,Major,2,Fog,Weekday
+164,2024-01-26,15:35,15,1,Kukatpally,Truck,Major,2,Clear,Weekday
+165,2024-12-25,15:17,15,12,Secunderabad,Bus,Major,2,Clear,Weekday
+166,2023-12-05,08:02,8,12,Gachibowli,Bus,Minor,1,Clear,Weekday
+167,2024-05-24,14:03,14,5,Dilsukhnagar,Auto,Minor,1,Rainy,Weekday
+168,2024-11-04,21:24,21,11,Gachibowli,Auto,Minor,1,Clear,Weekday
+169,2023-03-06,12:25,12,3,Kukatpally,Car,Minor,1,Clear,Weekday
+170,2024-02-09,10:13,10,2,"Hitech City",Bike,Major,2,Clear,Weekday
+171,2024-12-24,02:01,2,12,"LB Nagar",Car,Major,2,Fog,Weekday
+172,2024-08-08,00:27,0,8,Kukatpally,Auto,Minor,1,Fog,Weekday
+173,2024-06-05,08:22,8,6,Secunderabad,Auto,Minor,1,Clear,Weekday
+174,2023-10-25,14:39,14,10,Madhapur,Bus,Minor,1,Clear,Weekday
+175,2024-10-12,02:06,2,10,Dilsukhnagar,Car,Minor,1,Clear,Weekend
+176,2024-12-10,23:23,23,12,Madhapur,Truck,Minor,1,Clear,Weekday
+177,2023-06-06,14:27,14,6,Ameerpet,Bike,Minor,1,Fog,Weekday
+178,2023-08-20,09:41,9,8,"Hitech City",Auto,Fatal,3,Clear,Weekend
+179,2024-01-02,18:53,18,1,"LB Nagar",Auto,Minor,1,Clear,Weekday
+180,2024-11-03,23:33,23,11,Dilsukhnagar,Bus,Fatal,3,Rainy,Weekend
+181,2024-10-08,08:48,8,10,"LB Nagar",Bus,Minor,1,Clear,Weekday
+182,2023-06-21,02:58,2,6,Madhapur,Car,Major,2,Rainy,Weekday
+183,2024-07-30,09:08,9,7,Secunderabad,Bus,Minor,1,Clear,Weekday
+184,2024-08-08,11:21,11,8,Dilsukhnagar,Bus,Major,2,Clear,Weekday
+185,2023-07-04,22:00,22,7,Madhapur,Truck,Fatal,3,Clear,Weekday
+186,2023-06-17,14:22,14,6,Ameerpet,Truck,Major,2,Clear,Weekend
+187,2023-04-20,17:46,17,4,Kukatpally,Truck,Major,2,Clear,Weekday
+188,2024-07-09,11:24,11,7,Mehdipatnam,Bus,Minor,1,Rainy,Weekday
+189,2024-05-19,09:33,9,5,"LB Nagar",Auto,Minor,1,Clear,Weekend
+190,2024-01-06,00:41,0,1,Ameerpet,Bike,Fatal,3,Clear,Weekend
+191,2024-01-02,21:49,21,1,Ameerpet,Truck,Minor,1,Rainy,Weekday
+192,2024-08-04,18:58,18,8,Dilsukhnagar,Bike,Minor,1,Clear,Weekend
+193,2024-09-11,13:14,13,9,Kukatpally,Bike,Major,2,Rainy,Weekday
+194,2023-11-18,21:44,21,11,Gachibowli,Car,Minor,1,Clear,Weekend
+195,2024-02-18,03:17,3,2,Mehdipatnam,Auto,Fatal,3,Clear,Weekend
+196,2024-02-06,11:28,11,2,Madhapur,Truck,Minor,1,Clear,Weekday
+197,2024-12-30,08:41,8,12,"LB Nagar",Bike,Minor,1,Clear,Weekday
+198,2024-03-10,01:43,1,3,Kukatpally,Truck,Minor,1,Rainy,Weekend
+199,2024-12-20,22:44,22,12,"LB Nagar",Truck,Minor,1,Rainy,Weekday
+200,2023-10-27,15:44,15,10,Gachibowli,Truck,Minor,1,Clear,Weekday
+201,2024-04-13,10:42,10,4,Kukatpally,Car,Minor,1,Rainy,Weekend
+202,2024-07-29,18:38,18,7,"Hitech City",Car,Minor,1,Fog,Weekday
+203,2023-01-24,21:09,21,1,"Hitech City",Car,Fatal,3,Clear,Weekday
+204,2024-11-05,09:24,9,11,Kukatpally,Bike,Minor,1,Clear,Weekday
+205,2024-10-08,06:28,6,10,Gachibowli,Bike,Minor,1,Clear,Weekday
+206,2024-07-14,12:11,12,7,Madhapur,Auto,Minor,1,Clear,Weekend
+207,2024-04-13,15:40,15,4,Gachibowli,Bus,Fatal,3,Rainy,Weekend
+208,2023-04-16,02:31,2,4,"Hitech City",Truck,Minor,1,Clear,Weekend
+209,2023-08-04,01:59,1,8,Secunderabad,Car,Major,2,Clear,Weekday
+210,2023-10-05,12:42,12,10,"LB Nagar",Car,Minor,1,Clear,Weekday
+211,2024-04-18,07:10,7,4,Madhapur,Car,Minor,1,Clear,Weekday
+212,2023-07-03,02:38,2,7,Kukatpally,Auto,Fatal,3,Clear,Weekday
+213,2024-05-30,09:25,9,5,Dilsukhnagar,Auto,Fatal,3,Clear,Weekday
+214,2024-01-17,09:00,9,1,Dilsukhnagar,Auto,Minor,1,Clear,Weekday
+215,2023-02-13,01:08,1,2,Ameerpet,Auto,Minor,1,Clear,Weekday
+216,2023-06-28,14:21,14,6,"LB Nagar",Truck,Minor,1,Clear,Weekday
+217,2023-01-03,13:52,13,1,Kukatpally,Car,Minor,1,Clear,Weekday
+218,2023-10-21,21:50,21,10,Mehdipatnam,Bike,Minor,1,Clear,Weekend
+219,2023-11-12,11:29,11,11,Dilsukhnagar,Truck,Minor,1,Clear,Weekend
+220,2024-08-31,17:12,17,8,Gachibowli,Car,Minor,1,Fog,Weekend
+221,2024-11-03,23:03,23,11,Madhapur,Truck,Major,2,Fog,Weekend
+222,2023-09-03,11:18,11,9,"Hitech City",Auto,Major,2,Rainy,Weekend
+223,2024-07-25,00:17,0,7,Madhapur,Bus,Minor,1,Clear,Weekday
+224,2023-05-04,08:11,8,5,"LB Nagar",Auto,Minor,1,Clear,Weekday
+225,2023-10-03,08:35,8,10,Mehdipatnam,Auto,Minor,1,Clear,Weekday
+226,2023-12-01,15:46,15,12,Secunderabad,Truck,Minor,1,Rainy,Weekday
+227,2024-03-16,03:06,3,3,Kukatpally,Truck,Minor,1,Fog,Weekend
+228,2024-04-14,01:44,1,4,Dilsukhnagar,Auto,Minor,1,Clear,Weekend
+229,2024-09-18,17:58,17,9,"Hitech City",Bus,Fatal,3,Clear,Weekday
+230,2023-04-26,01:11,1,4,"LB Nagar",Truck,Minor,1,Clear,Weekday
+231,2024-03-09,11:18,11,3,Madhapur,Bike,Major,2,Rainy,Weekend
+232,2023-05-06,16:54,16,5,"LB Nagar",Bike,Minor,1,Clear,Weekend
+233,2023-07-27,11:06,11,7,"LB Nagar",Bus,Major,2,Clear,Weekday
+234,2024-09-22,00:31,0,9,Dilsukhnagar,Auto,Minor,1,Clear,Weekend
+235,2024-07-28,17:50,17,7,Mehdipatnam,Truck,Major,2,Clear,Weekend
+236,2024-02-08,14:15,14,2,Madhapur,Truck,Fatal,3,Clear,Weekday
+237,2024-01-09,06:38,6,1,Ameerpet,Car,Minor,1,Clear,Weekday
+238,2024-05-19,14:27,14,5,"LB Nagar",Bus,Major,2,Clear,Weekend
+239,2024-09-09,20:27,20,9,Ameerpet,Car,Minor,1,Rainy,Weekday
+240,2024-04-12,01:46,1,4,Kukatpally,Bus,Minor,1,Clear,Weekday
+241,2023-03-10,22:22,22,3,Madhapur,Truck,Minor,1,Clear,Weekday
+242,2023-02-25,11:47,11,2,Kukatpally,Truck,Minor,1,Clear,Weekend
+243,2024-06-04,04:49,4,6,Mehdipatnam,Bus,Major,2,Clear,Weekday
+244,2023-05-23,10:30,10,5,Mehdipatnam,Auto,Minor,1,Clear,Weekday
+245,2024-12-17,07:04,7,12,Madhapur,Truck,Major,2,Fog,Weekday
+246,2024-08-11,20:04,20,8,Secunderabad,Auto,Minor,1,Clear,Weekend
+247,2023-06-17,06:06,6,6,Mehdipatnam,Bike,Major,2,Rainy,Weekend
+248,2023-11-16,15:20,15,11,Ameerpet,Bus,Minor,1,Clear,Weekday
+249,2024-04-17,20:00,20,4,Kukatpally,Truck,Fatal,3,Clear,Weekday
+250,2024-01-14,12:57,12,1,"Hitech City",Auto,Major,2,Fog,Weekend
+251,2024-11-21,12:23,12,11,Ameerpet,Car,Minor,1,Rainy,Weekday
+252,2023-08-17,12:48,12,8,"Hitech City",Bike,Fatal,3,Fog,Weekday
+253,2024-03-12,11:33,11,3,"Hitech City",Bike,Minor,1,Clear,Weekday
+254,2024-07-20,22:15,22,7,Secunderabad,Auto,Fatal,3,Clear,Weekend
+255,2023-12-01,17:10,17,12,Madhapur,Auto,Fatal,3,Clear,Weekday
+256,2023-11-29,07:04,7,11,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+257,2023-02-13,16:05,16,2,Kukatpally,Truck,Minor,1,Rainy,Weekday
+258,2023-10-03,23:20,23,10,"LB Nagar",Bike,Major,2,Clear,Weekday
+259,2023-08-18,23:47,23,8,Kukatpally,Bus,Minor,1,Clear,Weekday
+260,2023-11-09,10:46,10,11,Kukatpally,Car,Major,2,Clear,Weekday
+261,2023-06-09,05:03,5,6,Gachibowli,Bike,Major,2,Fog,Weekday
+262,2024-03-15,17:37,17,3,Dilsukhnagar,Bike,Major,2,Clear,Weekday
+263,2024-12-19,17:29,17,12,"LB Nagar",Car,Major,2,Clear,Weekday
+264,2023-01-23,01:11,1,1,"Hitech City",Bus,Minor,1,Clear,Weekday
+265,2023-10-01,18:38,18,10,Ameerpet,Car,Minor,1,Clear,Weekend
+266,2024-12-17,11:18,11,12,Ameerpet,Bus,Minor,1,Fog,Weekday
+267,2023-03-25,16:45,16,3,"Hitech City",Truck,Minor,1,Fog,Weekend
+268,2024-11-28,18:59,18,11,Secunderabad,Bike,Minor,1,Clear,Weekday
+269,2024-11-10,21:32,21,11,Secunderabad,Car,Minor,1,Clear,Weekend
+270,2023-04-23,09:49,9,4,"LB Nagar",Bus,Fatal,3,Clear,Weekend
+271,2024-09-07,22:29,22,9,Secunderabad,Bike,Major,2,Rainy,Weekend
+272,2024-11-14,19:34,19,11,Dilsukhnagar,Bike,Major,2,Rainy,Weekday
+273,2024-01-19,16:40,16,1,"Hitech City",Car,Minor,1,Clear,Weekday
+274,2023-07-15,14:21,14,7,Secunderabad,Truck,Major,2,Rainy,Weekend
+275,2023-06-01,04:36,4,6,Madhapur,Bus,Fatal,3,Clear,Weekday
+276,2024-09-13,20:05,20,9,"Hitech City",Auto,Minor,1,Clear,Weekday
+277,2024-06-04,02:18,2,6,Mehdipatnam,Car,Minor,1,Clear,Weekday
+278,2024-07-17,03:11,3,7,Gachibowli,Auto,Minor,1,Clear,Weekday
+279,2024-09-23,06:30,6,9,Kukatpally,Auto,Fatal,3,Rainy,Weekday
+280,2023-01-27,23:36,23,1,Kukatpally,Truck,Minor,1,Rainy,Weekday
+281,2023-06-07,07:30,7,6,Secunderabad,Bus,Fatal,3,Clear,Weekday
+282,2023-11-25,23:07,23,11,Secunderabad,Car,Minor,1,Fog,Weekend
+283,2023-12-17,07:33,7,12,Ameerpet,Car,Minor,1,Clear,Weekend
+284,2024-11-12,17:51,17,11,Gachibowli,Bike,Minor,1,Rainy,Weekday
+285,2023-07-05,00:23,0,7,Secunderabad,Bus,Major,2,Rainy,Weekday
+286,2024-11-07,04:37,4,11,"Hitech City",Bike,Fatal,3,Fog,Weekday
+287,2024-12-24,15:37,15,12,Secunderabad,Bus,Minor,1,Rainy,Weekday
+288,2024-09-25,05:05,5,9,Ameerpet,Bus,Major,2,Clear,Weekday
+289,2023-09-10,11:58,11,9,"LB Nagar",Auto,Major,2,Clear,Weekend
+290,2024-03-21,00:13,0,3,Gachibowli,Car,Minor,1,Clear,Weekday
+291,2024-11-18,22:49,22,11,Kukatpally,Bike,Minor,1,Clear,Weekday
+292,2024-08-12,07:24,7,8,"LB Nagar",Bus,Major,2,Rainy,Weekday
+293,2023-01-12,21:35,21,1,Madhapur,Bus,Fatal,3,Clear,Weekday
+294,2024-11-19,02:23,2,11,Gachibowli,Car,Major,2,Clear,Weekday
+295,2023-12-12,16:42,16,12,Madhapur,Car,Minor,1,Clear,Weekday
+296,2023-02-24,07:51,7,2,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+297,2023-04-10,17:43,17,4,Gachibowli,Car,Minor,1,Clear,Weekday
+298,2023-05-03,12:59,12,5,Kukatpally,Truck,Minor,1,Clear,Weekday
+299,2024-05-15,20:11,20,5,Gachibowli,Truck,Minor,1,Clear,Weekday
+300,2024-05-11,20:14,20,5,Mehdipatnam,Bike,Major,2,Clear,Weekend
+301,2024-06-15,10:27,10,6,Gachibowli,Bike,Minor,1,Rainy,Weekend
+302,2024-04-06,16:41,16,4,"Hitech City",Bike,Minor,1,Clear,Weekend
+303,2023-12-07,03:28,3,12,"LB Nagar",Bike,Minor,1,Clear,Weekday
+304,2024-04-19,21:45,21,4,Ameerpet,Car,Minor,1,Clear,Weekday
+305,2023-03-27,15:31,15,3,"Hitech City",Car,Minor,1,Clear,Weekday
+306,2024-10-26,14:53,14,10,Gachibowli,Bike,Minor,1,Fog,Weekend
+307,2024-08-20,22:59,22,8,"LB Nagar",Bus,Minor,1,Fog,Weekday
+308,2023-01-08,17:18,17,1,"LB Nagar",Bike,Minor,1,Clear,Weekend
+309,2024-09-24,19:00,19,9,Kukatpally,Truck,Minor,1,Rainy,Weekday
+310,2024-08-25,15:14,15,8,"Hitech City",Truck,Major,2,Clear,Weekend
+311,2023-06-15,11:39,11,6,Kukatpally,Car,Minor,1,Clear,Weekday
+312,2023-02-28,08:41,8,2,Dilsukhnagar,Car,Major,2,Fog,Weekday
+313,2024-01-29,21:01,21,1,"LB Nagar",Car,Major,2,Fog,Weekday
+314,2023-03-06,18:44,18,3,Secunderabad,Auto,Major,2,Clear,Weekday
+315,2023-12-17,00:08,0,12,"Hitech City",Truck,Minor,1,Clear,Weekend
+316,2023-03-27,00:09,0,3,"LB Nagar",Auto,Minor,1,Clear,Weekday
+317,2023-03-30,04:14,4,3,Ameerpet,Bike,Minor,1,Clear,Weekday
+318,2024-05-13,02:27,2,5,Ameerpet,Truck,Major,2,Clear,Weekday
+319,2024-10-19,16:04,16,10,Madhapur,Truck,Minor,1,Rainy,Weekend
+320,2023-11-20,20:03,20,11,Ameerpet,Bus,Minor,1,Clear,Weekday
+321,2024-09-23,23:45,23,9,Madhapur,Auto,Minor,1,Clear,Weekday
+322,2023-09-16,16:39,16,9,"LB Nagar",Auto,Minor,1,Rainy,Weekend
+323,2023-12-16,18:19,18,12,Madhapur,Bus,Minor,1,Clear,Weekend
+324,2023-03-10,14:36,14,3,Mehdipatnam,Bike,Fatal,3,Clear,Weekday
+325,2024-12-29,06:45,6,12,Gachibowli,Bus,Major,2,Clear,Weekend
+326,2024-10-31,11:08,11,10,Madhapur,Bus,Major,2,Rainy,Weekday
+327,2023-02-22,11:54,11,2,Ameerpet,Bus,Major,2,Fog,Weekday
+328,2024-12-21,18:04,18,12,Dilsukhnagar,Bike,Fatal,3,Clear,Weekend
+329,2023-10-18,20:45,20,10,Secunderabad,Auto,Minor,1,Clear,Weekday
+330,2024-08-20,08:16,8,8,Dilsukhnagar,Auto,Minor,1,Clear,Weekday
+331,2024-05-28,19:39,19,5,Secunderabad,Bus,Minor,1,Clear,Weekday
+332,2023-10-05,12:30,12,10,Ameerpet,Bus,Minor,1,Rainy,Weekday
+333,2024-08-01,13:48,13,8,Kukatpally,Car,Major,2,Rainy,Weekday
+334,2023-11-11,22:09,22,11,Madhapur,Bike,Major,2,Rainy,Weekend
+335,2024-07-06,05:01,5,7,Gachibowli,Bus,Minor,1,Fog,Weekend
+336,2024-09-21,12:25,12,9,Mehdipatnam,Bus,Minor,1,Fog,Weekend
+337,2024-08-24,09:04,9,8,Madhapur,Truck,Minor,1,Clear,Weekend
+338,2023-02-22,22:10,22,2,Kukatpally,Bike,Major,2,Clear,Weekday
+339,2023-11-22,02:45,2,11,Gachibowli,Auto,Major,2,Clear,Weekday
+340,2023-12-31,00:25,0,12,Ameerpet,Truck,Major,2,Clear,Weekend
+341,2023-12-03,15:28,15,12,Secunderabad,Bike,Major,2,Clear,Weekend
+342,2024-02-08,19:55,19,2,"Hitech City",Truck,Minor,1,Clear,Weekday
+343,2024-03-23,05:33,5,3,Gachibowli,Truck,Minor,1,Clear,Weekend
+344,2024-03-29,16:26,16,3,Dilsukhnagar,Bike,Minor,1,Clear,Weekday
+345,2023-05-01,16:09,16,5,Secunderabad,Truck,Minor,1,Rainy,Weekday
+346,2024-04-22,04:06,4,4,Secunderabad,Bus,Minor,1,Clear,Weekday
+347,2023-05-01,00:08,0,5,Madhapur,Auto,Minor,1,Clear,Weekday
+348,2024-07-10,22:24,22,7,"LB Nagar",Car,Minor,1,Clear,Weekday
+349,2024-10-27,19:06,19,10,Madhapur,Car,Minor,1,Clear,Weekend
+350,2023-05-08,01:18,1,5,Secunderabad,Car,Major,2,Clear,Weekday
+351,2024-10-03,14:45,14,10,Kukatpally,Bus,Fatal,3,Clear,Weekday
+352,2024-03-15,17:10,17,3,Gachibowli,Truck,Major,2,Clear,Weekday
+353,2024-01-05,18:44,18,1,Gachibowli,Bike,Major,2,Clear,Weekday
+354,2023-12-15,22:03,22,12,Madhapur,Bike,Minor,1,Clear,Weekday
+355,2023-03-07,19:52,19,3,Gachibowli,Auto,Major,2,Clear,Weekday
+356,2024-07-11,05:25,5,7,Secunderabad,Car,Major,2,Clear,Weekday
+357,2023-03-04,16:17,16,3,Madhapur,Truck,Minor,1,Clear,Weekend
+358,2023-12-15,13:29,13,12,Secunderabad,Car,Fatal,3,Fog,Weekday
+359,2023-11-10,03:21,3,11,"Hitech City",Bus,Major,2,Clear,Weekday
+360,2023-10-01,19:46,19,10,Secunderabad,Car,Major,2,Fog,Weekend
+361,2024-08-15,21:12,21,8,Mehdipatnam,Bike,Major,2,Rainy,Weekday
+362,2023-11-21,00:26,0,11,"LB Nagar",Truck,Minor,1,Clear,Weekday
+363,2023-06-09,10:51,10,6,"LB Nagar",Bike,Major,2,Clear,Weekday
+364,2023-03-09,12:36,12,3,Secunderabad,Auto,Minor,1,Clear,Weekday
+365,2024-05-04,13:43,13,5,Ameerpet,Bus,Major,2,Rainy,Weekend
+366,2023-07-29,21:18,21,7,Ameerpet,Bike,Major,2,Clear,Weekend
+367,2023-03-31,23:54,23,3,Secunderabad,Car,Minor,1,Rainy,Weekday
+368,2023-01-09,19:59,19,1,Gachibowli,Bike,Minor,1,Clear,Weekday
+369,2023-05-28,12:18,12,5,Mehdipatnam,Bus,Minor,1,Clear,Weekend
+370,2023-09-29,08:10,8,9,"Hitech City",Bus,Major,2,Clear,Weekday
+371,2023-05-25,09:17,9,5,Gachibowli,Bike,Major,2,Clear,Weekday
+372,2024-08-18,17:20,17,8,Gachibowli,Car,Minor,1,Fog,Weekend
+373,2024-08-21,20:35,20,8,Mehdipatnam,Auto,Fatal,3,Clear,Weekday
+374,2023-05-08,17:07,17,5,"LB Nagar",Car,Minor,1,Rainy,Weekday
+375,2023-03-12,18:41,18,3,Gachibowli,Bike,Minor,1,Clear,Weekend
+376,2023-06-24,20:33,20,6,Secunderabad,Bus,Major,2,Rainy,Weekend
+377,2024-10-17,02:20,2,10,"LB Nagar",Bus,Minor,1,Clear,Weekday
+378,2023-04-10,00:33,0,4,Kukatpally,Car,Minor,1,Clear,Weekday
+379,2023-01-21,21:53,21,1,Mehdipatnam,Auto,Minor,1,Clear,Weekend
+380,2023-11-29,02:29,2,11,Ameerpet,Bus,Major,2,Rainy,Weekday
+381,2024-08-02,20:13,20,8,Gachibowli,Auto,Minor,1,Clear,Weekday
+382,2023-09-18,01:26,1,9,Secunderabad,Truck,Minor,1,Clear,Weekday
+383,2024-09-08,04:52,4,9,Ameerpet,Truck,Major,2,Rainy,Weekend
+384,2023-02-01,16:17,16,2,Gachibowli,Bike,Minor,1,Rainy,Weekday
+385,2023-07-26,20:14,20,7,Kukatpally,Bus,Minor,1,Clear,Weekday
+386,2023-12-25,08:45,8,12,Kukatpally,Auto,Minor,1,Clear,Weekday
+387,2023-12-13,20:44,20,12,Gachibowli,Truck,Major,2,Clear,Weekday
+388,2024-08-07,02:26,2,8,Kukatpally,Auto,Minor,1,Clear,Weekday
+389,2023-02-02,04:07,4,2,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+390,2024-05-14,14:21,14,5,Kukatpally,Car,Minor,1,Clear,Weekday
+391,2024-03-08,10:19,10,3,Ameerpet,Truck,Minor,1,Clear,Weekday
+392,2023-07-26,19:24,19,7,Madhapur,Bike,Major,2,Clear,Weekday
+393,2024-08-16,16:41,16,8,Secunderabad,Bike,Major,2,Clear,Weekday
+394,2024-08-26,19:27,19,8,Madhapur,Auto,Major,2,Clear,Weekday
+395,2024-11-06,01:07,1,11,Ameerpet,Auto,Fatal,3,Clear,Weekday
+396,2024-01-04,02:59,2,1,Gachibowli,Bike,Major,2,Clear,Weekday
+397,2024-12-18,05:39,5,12,Mehdipatnam,Bike,Major,2,Rainy,Weekday
+398,2024-03-31,21:17,21,3,Dilsukhnagar,Auto,Major,2,Fog,Weekend
+399,2023-11-23,21:14,21,11,Kukatpally,Bus,Major,2,Clear,Weekday
+400,2023-01-16,09:06,9,1,Kukatpally,Car,Minor,1,Clear,Weekday
+401,2024-01-30,17:49,17,1,Mehdipatnam,Bus,Minor,1,Clear,Weekday
+402,2023-06-21,08:39,8,6,"Hitech City",Auto,Minor,1,Clear,Weekday
+403,2024-03-30,08:09,8,3,"Hitech City",Truck,Major,2,Rainy,Weekend
+404,2023-06-04,04:45,4,6,"Hitech City",Bus,Minor,1,Clear,Weekend
+405,2023-09-05,09:07,9,9,Mehdipatnam,Truck,Minor,1,Clear,Weekday
+406,2023-06-04,23:47,23,6,Gachibowli,Truck,Minor,1,Clear,Weekend
+407,2023-10-03,12:06,12,10,"LB Nagar",Car,Fatal,3,Clear,Weekday
+408,2023-02-28,22:05,22,2,Kukatpally,Bus,Minor,1,Clear,Weekday
+409,2024-01-14,04:06,4,1,Dilsukhnagar,Car,Minor,1,Clear,Weekend
+410,2024-11-19,18:17,18,11,"Hitech City",Bike,Major,2,Clear,Weekday
+411,2024-06-09,10:26,10,6,Kukatpally,Bus,Minor,1,Clear,Weekend
+412,2024-01-02,17:03,17,1,Dilsukhnagar,Auto,Major,2,Rainy,Weekday
+413,2023-02-26,10:40,10,2,Mehdipatnam,Auto,Minor,1,Clear,Weekend
+414,2023-06-06,06:54,6,6,Kukatpally,Truck,Minor,1,Fog,Weekday
+415,2024-08-03,16:01,16,8,Madhapur,Auto,Minor,1,Fog,Weekend
+416,2024-06-26,22:07,22,6,Mehdipatnam,Car,Minor,1,Clear,Weekday
+417,2023-10-21,03:28,3,10,Mehdipatnam,Truck,Fatal,3,Fog,Weekend
+418,2024-04-09,07:08,7,4,Dilsukhnagar,Car,Major,2,Rainy,Weekday
+419,2023-06-03,06:44,6,6,Kukatpally,Auto,Major,2,Clear,Weekend
+420,2024-09-24,00:06,0,9,"Hitech City",Truck,Minor,1,Clear,Weekday
+421,2023-06-17,07:49,7,6,Ameerpet,Auto,Minor,1,Clear,Weekend
+422,2023-12-03,10:10,10,12,Madhapur,Car,Major,2,Rainy,Weekend
+423,2024-06-23,18:31,18,6,Ameerpet,Car,Major,2,Clear,Weekend
+424,2023-07-14,18:05,18,7,"LB Nagar",Auto,Major,2,Clear,Weekday
+425,2024-01-15,10:16,10,1,Dilsukhnagar,Car,Major,2,Clear,Weekday
+426,2023-08-03,11:01,11,8,Kukatpally,Auto,Major,2,Fog,Weekday
+427,2023-03-29,12:43,12,3,Dilsukhnagar,Auto,Fatal,3,Clear,Weekday
+428,2023-01-01,12:13,12,1,Secunderabad,Car,Minor,1,Rainy,Weekend
+429,2023-08-15,19:29,19,8,Secunderabad,Bus,Minor,1,Fog,Weekday
+430,2023-07-22,09:20,9,7,Ameerpet,Bus,Minor,1,Rainy,Weekend
+431,2023-06-07,10:26,10,6,Dilsukhnagar,Auto,Major,2,Clear,Weekday
+432,2024-10-12,23:17,23,10,"LB Nagar",Bus,Major,2,Rainy,Weekend
+433,2023-09-11,06:37,6,9,Madhapur,Bus,Major,2,Clear,Weekday
+434,2024-06-09,13:12,13,6,Dilsukhnagar,Truck,Major,2,Clear,Weekend
+435,2023-04-23,15:47,15,4,"LB Nagar",Truck,Minor,1,Clear,Weekend
+436,2024-12-29,14:47,14,12,Dilsukhnagar,Bus,Minor,1,Clear,Weekend
+437,2024-01-27,00:49,0,1,Mehdipatnam,Car,Minor,1,Fog,Weekend
+438,2023-05-07,23:35,23,5,Ameerpet,Car,Minor,1,Clear,Weekend
+439,2023-03-11,15:48,15,3,Dilsukhnagar,Auto,Major,2,Clear,Weekend
+440,2024-09-16,06:46,6,9,Ameerpet,Auto,Minor,1,Fog,Weekday
+441,2024-11-27,11:49,11,11,Mehdipatnam,Bus,Minor,1,Clear,Weekday
+442,2024-11-23,03:29,3,11,Mehdipatnam,Bike,Major,2,Clear,Weekend
+443,2024-11-14,03:24,3,11,Mehdipatnam,Truck,Minor,1,Clear,Weekday
+444,2023-03-29,18:46,18,3,Dilsukhnagar,Auto,Minor,1,Clear,Weekday
+445,2024-03-31,10:23,10,3,Madhapur,Auto,Major,2,Fog,Weekend
+446,2023-02-26,16:51,16,2,Ameerpet,Truck,Major,2,Rainy,Weekend
+447,2023-05-20,02:44,2,5,Madhapur,Car,Minor,1,Clear,Weekend
+448,2024-10-21,04:59,4,10,"LB Nagar",Auto,Minor,1,Clear,Weekday
+449,2023-10-27,11:37,11,10,Mehdipatnam,Bus,Major,2,Fog,Weekday
+450,2024-11-18,10:27,10,11,Gachibowli,Car,Minor,1,Clear,Weekday
+451,2024-07-09,11:59,11,7,Dilsukhnagar,Auto,Minor,1,Clear,Weekday
+452,2023-04-17,21:55,21,4,Dilsukhnagar,Bike,Minor,1,Clear,Weekday
+453,2023-06-08,06:59,6,6,"Hitech City",Auto,Minor,1,Clear,Weekday
+454,2024-03-25,18:34,18,3,Mehdipatnam,Auto,Minor,1,Clear,Weekday
+455,2023-04-27,01:04,1,4,Mehdipatnam,Auto,Minor,1,Rainy,Weekday
+456,2023-09-22,01:06,1,9,Dilsukhnagar,Bike,Minor,1,Clear,Weekday
+457,2023-10-04,14:40,14,10,"LB Nagar",Auto,Fatal,3,Clear,Weekday
+458,2023-05-29,19:40,19,5,Kukatpally,Car,Major,2,Clear,Weekday
+459,2024-05-01,11:53,11,5,"Hitech City",Bus,Minor,1,Rainy,Weekday
+460,2023-06-18,07:37,7,6,Madhapur,Truck,Major,2,Clear,Weekend
+461,2023-01-31,20:30,20,1,"Hitech City",Bike,Major,2,Clear,Weekday
+462,2024-10-19,12:26,12,10,Mehdipatnam,Truck,Minor,1,Rainy,Weekend
+463,2023-01-29,10:16,10,1,"Hitech City",Bike,Major,2,Fog,Weekend
+464,2023-06-30,21:03,21,6,Ameerpet,Car,Minor,1,Clear,Weekday
+465,2023-12-31,23:42,23,12,Kukatpally,Bike,Minor,1,Clear,Weekend
+466,2023-02-09,13:29,13,2,Madhapur,Auto,Minor,1,Fog,Weekday
+467,2023-06-15,14:42,14,6,Kukatpally,Auto,Minor,1,Clear,Weekday
+468,2024-10-15,16:01,16,10,"LB Nagar",Bus,Major,2,Rainy,Weekday
+469,2023-11-22,21:41,21,11,Mehdipatnam,Auto,Minor,1,Clear,Weekday
+470,2024-06-12,01:50,1,6,Madhapur,Bike,Minor,1,Clear,Weekday
+471,2023-04-26,13:05,13,4,Secunderabad,Bike,Minor,1,Clear,Weekday
+472,2023-05-24,09:13,9,5,Mehdipatnam,Bike,Fatal,3,Clear,Weekday
+473,2024-02-27,10:03,10,2,Secunderabad,Auto,Minor,1,Clear,Weekday
+474,2023-07-18,19:16,19,7,Kukatpally,Bus,Minor,1,Fog,Weekday
+475,2023-07-07,07:22,7,7,Mehdipatnam,Truck,Minor,1,Clear,Weekday
+476,2023-05-15,12:59,12,5,Ameerpet,Auto,Major,2,Clear,Weekday
+477,2023-12-28,18:05,18,12,Dilsukhnagar,Auto,Major,2,Clear,Weekday
+478,2024-06-27,06:48,6,6,Secunderabad,Bike,Minor,1,Clear,Weekday
+479,2024-01-04,06:44,6,1,"LB Nagar",Bike,Minor,1,Rainy,Weekday
+480,2023-11-28,12:23,12,11,Gachibowli,Truck,Major,2,Clear,Weekday
+481,2024-11-09,18:49,18,11,Dilsukhnagar,Bike,Major,2,Clear,Weekend
+482,2024-02-15,11:43,11,2,Ameerpet,Auto,Minor,1,Clear,Weekday
+483,2023-06-20,19:53,19,6,Madhapur,Bike,Minor,1,Clear,Weekday
+484,2023-10-31,00:47,0,10,Kukatpally,Auto,Major,2,Clear,Weekday
+485,2024-05-04,18:41,18,5,Ameerpet,Auto,Major,2,Clear,Weekend
+486,2023-03-30,09:27,9,3,Gachibowli,Auto,Fatal,3,Fog,Weekday
+487,2023-05-31,23:37,23,5,Dilsukhnagar,Bus,Fatal,3,Clear,Weekday
+488,2023-03-26,13:27,13,3,Dilsukhnagar,Bike,Minor,1,Clear,Weekend
+489,2024-11-14,11:18,11,11,Mehdipatnam,Car,Major,2,Clear,Weekday
+490,2024-04-15,04:17,4,4,Mehdipatnam,Auto,Minor,1,Clear,Weekday
+491,2023-11-03,16:30,16,11,Kukatpally,Truck,Minor,1,Clear,Weekday
+492,2023-03-15,02:04,2,3,Madhapur,Car,Minor,1,Fog,Weekday
+493,2024-12-30,18:55,18,12,Dilsukhnagar,Truck,Minor,1,Fog,Weekday
+494,2024-10-11,22:55,22,10,Secunderabad,Car,Minor,1,Clear,Weekday
+495,2024-03-08,04:23,4,3,Dilsukhnagar,Car,Minor,1,Clear,Weekday
+496,2024-02-22,18:35,18,2,Kukatpally,Bike,Fatal,3,Clear,Weekday
+497,2023-05-01,03:02,3,5,Dilsukhnagar,Truck,Major,2,Clear,Weekday
+498,2024-04-12,20:01,20,4,Gachibowli,Truck,Major,2,Clear,Weekday
+499,2024-01-16,06:57,6,1,Kukatpally,Bus,Minor,1,Clear,Weekday
+500,2024-10-12,23:36,23,10,Ameerpet,Bike,Major,2,Clear,Weekend
+501,2024-02-24,00:27,0,2,"Hitech City",Car,Minor,1,Rainy,Weekend
+502,2024-06-22,12:46,12,6,Secunderabad,Car,Minor,1,Clear,Weekend
+503,2024-05-20,13:40,13,5,Madhapur,Bike,Minor,1,Rainy,Weekday
+504,2023-04-04,03:55,3,4,Kukatpally,Truck,Fatal,3,Rainy,Weekday
+505,2023-10-30,20:41,20,10,Madhapur,Car,Minor,1,Clear,Weekday
+506,2024-01-15,02:14,2,1,Madhapur,Bike,Major,2,Clear,Weekday
+507,2024-07-15,14:42,14,7,Madhapur,Car,Major,2,Clear,Weekday
+508,2024-10-11,12:10,12,10,"LB Nagar",Auto,Minor,1,Clear,Weekday
+509,2024-03-23,03:01,3,3,Gachibowli,Truck,Fatal,3,Rainy,Weekend
+510,2023-12-13,12:42,12,12,Dilsukhnagar,Bus,Minor,1,Clear,Weekday
+511,2023-08-04,02:31,2,8,"Hitech City",Truck,Minor,1,Clear,Weekday
+512,2023-09-13,01:08,1,9,"Hitech City",Auto,Minor,1,Clear,Weekday
+513,2024-01-20,08:31,8,1,Gachibowli,Auto,Minor,1,Rainy,Weekend
+514,2023-01-20,03:18,3,1,Kukatpally,Car,Minor,1,Clear,Weekday
+515,2024-12-24,11:51,11,12,Dilsukhnagar,Truck,Fatal,3,Clear,Weekday
+516,2023-10-23,13:12,13,10,Gachibowli,Car,Minor,1,Rainy,Weekday
+517,2024-02-16,19:38,19,2,Kukatpally,Car,Minor,1,Clear,Weekday
+518,2024-07-19,04:49,4,7,Dilsukhnagar,Bike,Minor,1,Rainy,Weekday
+519,2024-01-23,20:19,20,1,"Hitech City",Auto,Minor,1,Clear,Weekday
+520,2023-01-19,10:53,10,1,Ameerpet,Auto,Major,2,Clear,Weekday
+521,2024-03-26,01:06,1,3,Ameerpet,Bus,Minor,1,Rainy,Weekday
+522,2024-03-03,05:22,5,3,"Hitech City",Car,Major,2,Fog,Weekend
+523,2024-06-22,23:15,23,6,Madhapur,Bus,Minor,1,Clear,Weekend
+524,2023-02-28,12:54,12,2,Madhapur,Truck,Minor,1,Clear,Weekday
+525,2023-06-10,15:10,15,6,Mehdipatnam,Truck,Major,2,Rainy,Weekend
+526,2024-02-19,22:26,22,2,Secunderabad,Auto,Minor,1,Rainy,Weekday
+527,2023-08-01,17:28,17,8,Gachibowli,Truck,Minor,1,Clear,Weekday
+528,2024-04-04,13:05,13,4,Ameerpet,Auto,Major,2,Clear,Weekday
+529,2023-06-27,01:09,1,6,Secunderabad,Bike,Minor,1,Clear,Weekday
+530,2023-05-28,09:53,9,5,Madhapur,Truck,Minor,1,Clear,Weekend
+531,2024-08-24,17:52,17,8,Secunderabad,Truck,Fatal,3,Rainy,Weekend
+532,2024-04-05,09:36,9,4,Kukatpally,Bus,Minor,1,Rainy,Weekday
+533,2024-07-04,17:34,17,7,Gachibowli,Car,Major,2,Clear,Weekday
+534,2024-07-15,10:02,10,7,Madhapur,Car,Minor,1,Clear,Weekday
+535,2024-01-23,11:34,11,1,Kukatpally,Bus,Fatal,3,Rainy,Weekday
+536,2023-02-18,10:19,10,2,Secunderabad,Truck,Fatal,3,Clear,Weekend
+537,2023-02-24,11:22,11,2,Dilsukhnagar,Bike,Major,2,Clear,Weekday
+538,2024-04-12,13:33,13,4,Mehdipatnam,Bike,Minor,1,Rainy,Weekday
+539,2024-02-20,20:03,20,2,Gachibowli,Truck,Minor,1,Clear,Weekday
+540,2024-12-06,18:04,18,12,Kukatpally,Bus,Fatal,3,Rainy,Weekday
+541,2023-02-18,13:43,13,2,Dilsukhnagar,Bus,Major,2,Clear,Weekend
+542,2024-05-16,16:58,16,5,Gachibowli,Bike,Minor,1,Fog,Weekday
+543,2023-04-13,19:24,19,4,Kukatpally,Truck,Minor,1,Clear,Weekday
+544,2024-05-13,14:21,14,5,Ameerpet,Truck,Minor,1,Clear,Weekday
+545,2024-04-17,17:01,17,4,Kukatpally,Bike,Minor,1,Clear,Weekday
+546,2024-09-22,18:45,18,9,"Hitech City",Truck,Minor,1,Rainy,Weekend
+547,2023-02-08,08:24,8,2,Ameerpet,Truck,Major,2,Clear,Weekday
+548,2023-07-15,22:53,22,7,Dilsukhnagar,Bike,Minor,1,Clear,Weekend
+549,2023-08-04,20:57,20,8,Secunderabad,Auto,Major,2,Clear,Weekday
+550,2023-05-03,13:17,13,5,Madhapur,Car,Minor,1,Rainy,Weekday
+551,2023-01-27,18:26,18,1,Madhapur,Bike,Minor,1,Rainy,Weekday
+552,2023-10-21,11:29,11,10,"Hitech City",Bus,Major,2,Clear,Weekend
+553,2024-11-10,01:57,1,11,Madhapur,Truck,Major,2,Clear,Weekend
+554,2023-07-31,22:00,22,7,Madhapur,Truck,Minor,1,Rainy,Weekday
+555,2024-05-30,18:17,18,5,Gachibowli,Bike,Minor,1,Clear,Weekday
+556,2024-07-21,21:31,21,7,"LB Nagar",Bus,Minor,1,Fog,Weekend
+557,2024-05-31,04:42,4,5,Secunderabad,Bike,Minor,1,Rainy,Weekday
+558,2023-02-22,18:40,18,2,"Hitech City",Car,Major,2,Clear,Weekday
+559,2023-09-01,02:27,2,9,Ameerpet,Auto,Major,2,Clear,Weekday
+560,2023-01-27,13:13,13,1,Mehdipatnam,Auto,Fatal,3,Clear,Weekday
+561,2023-08-17,20:42,20,8,Kukatpally,Truck,Major,2,Clear,Weekday
+562,2024-07-23,14:10,14,7,Kukatpally,Truck,Minor,1,Rainy,Weekday
+563,2024-09-14,03:57,3,9,"LB Nagar",Truck,Minor,1,Clear,Weekend
+564,2023-10-31,03:59,3,10,Kukatpally,Bike,Minor,1,Clear,Weekday
+565,2023-01-07,21:00,21,1,"Hitech City",Bus,Minor,1,Clear,Weekend
+566,2023-04-25,16:23,16,4,Madhapur,Bus,Fatal,3,Clear,Weekday
+567,2024-08-15,08:55,8,8,"LB Nagar",Bus,Minor,1,Clear,Weekday
+568,2024-03-13,22:28,22,3,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+569,2024-01-25,07:50,7,1,Madhapur,Auto,Fatal,3,Rainy,Weekday
+570,2023-12-09,04:37,4,12,Madhapur,Bike,Minor,1,Clear,Weekend
+571,2024-11-20,20:40,20,11,Ameerpet,Auto,Major,2,Clear,Weekday
+572,2024-06-20,14:29,14,6,Gachibowli,Truck,Minor,1,Clear,Weekday
+573,2024-02-05,06:07,6,2,Ameerpet,Car,Major,2,Clear,Weekday
+574,2024-02-14,10:05,10,2,Secunderabad,Bus,Minor,1,Clear,Weekday
+575,2024-03-05,15:59,15,3,Secunderabad,Car,Minor,1,Clear,Weekday
+576,2023-10-11,03:50,3,10,Mehdipatnam,Bus,Major,2,Clear,Weekday
+577,2024-11-07,16:47,16,11,Ameerpet,Bike,Minor,1,Clear,Weekday
+578,2024-06-23,09:11,9,6,Gachibowli,Bus,Minor,1,Clear,Weekend
+579,2023-06-20,13:36,13,6,Dilsukhnagar,Truck,Major,2,Clear,Weekday
+580,2024-10-20,17:04,17,10,Dilsukhnagar,Truck,Minor,1,Clear,Weekend
+581,2024-10-20,17:58,17,10,Kukatpally,Auto,Major,2,Rainy,Weekend
+582,2024-01-01,09:06,9,1,Kukatpally,Bus,Minor,1,Clear,Weekday
+583,2024-03-13,12:40,12,3,Mehdipatnam,Bus,Major,2,Clear,Weekday
+584,2024-03-24,13:51,13,3,Madhapur,Truck,Minor,1,Clear,Weekend
+585,2024-10-29,18:42,18,10,Dilsukhnagar,Truck,Major,2,Clear,Weekday
+586,2024-08-13,16:37,16,8,Gachibowli,Auto,Minor,1,Clear,Weekday
+587,2024-11-14,11:30,11,11,Ameerpet,Auto,Minor,1,Rainy,Weekday
+588,2023-03-25,05:58,5,3,Gachibowli,Bike,Minor,1,Clear,Weekend
+589,2024-06-27,14:17,14,6,"Hitech City",Car,Minor,1,Clear,Weekday
+590,2023-05-28,23:17,23,5,Madhapur,Bus,Minor,1,Clear,Weekend
+591,2024-01-18,07:29,7,1,Secunderabad,Car,Minor,1,Fog,Weekday
+592,2023-01-24,19:01,19,1,"Hitech City",Auto,Minor,1,Clear,Weekday
+593,2023-03-31,05:47,5,3,Dilsukhnagar,Bike,Fatal,3,Clear,Weekday
+594,2023-02-17,12:43,12,2,Dilsukhnagar,Truck,Major,2,Rainy,Weekday
+595,2023-12-16,01:07,1,12,Madhapur,Bus,Minor,1,Clear,Weekend
+596,2024-11-28,06:09,6,11,Ameerpet,Car,Fatal,3,Clear,Weekday
+597,2023-10-13,00:38,0,10,"LB Nagar",Bus,Minor,1,Clear,Weekday
+598,2023-01-31,07:44,7,1,Gachibowli,Bike,Minor,1,Clear,Weekday
+599,2024-06-08,17:55,17,6,Mehdipatnam,Truck,Minor,1,Clear,Weekend
+600,2024-02-14,11:12,11,2,Secunderabad,Auto,Minor,1,Clear,Weekday
+601,2023-02-04,09:01,9,2,Madhapur,Bike,Major,2,Fog,Weekend
+602,2023-01-14,02:49,2,1,Gachibowli,Bus,Minor,1,Clear,Weekend
+603,2024-01-29,22:04,22,1,Ameerpet,Car,Fatal,3,Rainy,Weekday
+604,2023-08-31,05:32,5,8,Gachibowli,Bus,Major,2,Clear,Weekday
+605,2023-12-06,07:22,7,12,Madhapur,Auto,Major,2,Clear,Weekday
+606,2024-05-22,04:36,4,5,Secunderabad,Bike,Major,2,Clear,Weekday
+607,2024-12-07,21:01,21,12,Kukatpally,Truck,Fatal,3,Clear,Weekend
+608,2023-04-14,01:02,1,4,Gachibowli,Auto,Major,2,Rainy,Weekday
+609,2024-05-05,00:19,0,5,"LB Nagar",Bike,Minor,1,Rainy,Weekend
+610,2023-01-27,13:26,13,1,Kukatpally,Car,Minor,1,Clear,Weekday
+611,2024-08-18,10:59,10,8,Madhapur,Auto,Minor,1,Clear,Weekend
+612,2023-10-04,15:55,15,10,Secunderabad,Bus,Minor,1,Clear,Weekday
+613,2024-10-15,21:27,21,10,Madhapur,Auto,Fatal,3,Rainy,Weekday
+614,2024-06-19,02:37,2,6,Mehdipatnam,Car,Minor,1,Clear,Weekday
+615,2023-11-30,02:27,2,11,Mehdipatnam,Bike,Major,2,Clear,Weekday
+616,2023-12-07,02:00,2,12,"Hitech City",Auto,Minor,1,Clear,Weekday
+617,2024-10-09,01:08,1,10,Dilsukhnagar,Bus,Minor,1,Clear,Weekday
+618,2024-10-15,12:22,12,10,Ameerpet,Truck,Minor,1,Clear,Weekday
+619,2023-11-30,14:58,14,11,Secunderabad,Bus,Major,2,Clear,Weekday
+620,2024-12-29,01:56,1,12,Madhapur,Truck,Major,2,Clear,Weekend
+621,2023-04-12,21:01,21,4,Secunderabad,Auto,Major,2,Fog,Weekday
+622,2024-12-13,19:41,19,12,Madhapur,Truck,Minor,1,Clear,Weekday
+623,2023-12-12,05:53,5,12,Gachibowli,Truck,Fatal,3,Rainy,Weekday
+624,2023-09-13,08:42,8,9,"Hitech City",Car,Major,2,Clear,Weekday
+625,2023-12-02,03:33,3,12,Gachibowli,Car,Minor,1,Clear,Weekend
+626,2024-12-22,00:09,0,12,Gachibowli,Bike,Minor,1,Clear,Weekend
+627,2023-02-05,12:17,12,2,Kukatpally,Bike,Minor,1,Clear,Weekend
+628,2023-09-02,22:34,22,9,"LB Nagar",Car,Major,2,Clear,Weekend
+629,2024-11-27,14:53,14,11,Gachibowli,Truck,Minor,1,Clear,Weekday
+630,2024-10-21,08:12,8,10,Madhapur,Car,Minor,1,Clear,Weekday
+631,2024-06-09,02:33,2,6,Kukatpally,Car,Major,2,Clear,Weekend
+632,2024-06-18,21:40,21,6,"Hitech City",Truck,Minor,1,Clear,Weekday
+633,2024-12-11,05:57,5,12,Dilsukhnagar,Bus,Minor,1,Rainy,Weekday
+634,2023-11-26,21:09,21,11,Gachibowli,Car,Minor,1,Clear,Weekend
+635,2024-02-22,06:40,6,2,"LB Nagar",Auto,Major,2,Clear,Weekday
+636,2023-09-29,18:39,18,9,Madhapur,Bus,Major,2,Clear,Weekday
+637,2024-06-15,23:57,23,6,Ameerpet,Bus,Major,2,Rainy,Weekend
+638,2024-09-06,07:28,7,9,"Hitech City",Auto,Major,2,Clear,Weekday
+639,2024-07-11,03:11,3,7,Madhapur,Auto,Major,2,Clear,Weekday
+640,2024-07-31,01:44,1,7,Dilsukhnagar,Bike,Minor,1,Rainy,Weekday
+641,2024-07-13,21:36,21,7,"LB Nagar",Truck,Minor,1,Clear,Weekend
+642,2023-07-23,08:14,8,7,Dilsukhnagar,Bike,Major,2,Rainy,Weekend
+643,2024-12-11,08:00,8,12,Secunderabad,Auto,Fatal,3,Clear,Weekday
+644,2024-10-30,09:56,9,10,Madhapur,Car,Major,2,Clear,Weekday
+645,2024-06-01,15:24,15,6,Kukatpally,Truck,Major,2,Clear,Weekend
+646,2023-05-30,02:46,2,5,Gachibowli,Bus,Minor,1,Clear,Weekday
+647,2024-01-15,20:45,20,1,Madhapur,Bus,Major,2,Clear,Weekday
+648,2024-04-12,11:35,11,4,Ameerpet,Auto,Minor,1,Rainy,Weekday
+649,2023-08-26,22:44,22,8,"Hitech City",Bike,Major,2,Rainy,Weekend
+650,2024-06-04,07:01,7,6,Dilsukhnagar,Auto,Minor,1,Fog,Weekday
+651,2023-10-17,08:59,8,10,Madhapur,Bus,Major,2,Rainy,Weekday
+652,2023-08-08,11:23,11,8,Kukatpally,Bus,Major,2,Rainy,Weekday
+653,2024-08-20,18:02,18,8,Madhapur,Car,Minor,1,Clear,Weekday
+654,2023-02-18,19:52,19,2,Madhapur,Bike,Major,2,Fog,Weekend
+655,2023-11-19,03:54,3,11,Madhapur,Truck,Minor,1,Clear,Weekend
+656,2024-02-09,18:56,18,2,Ameerpet,Auto,Minor,1,Rainy,Weekday
+657,2023-01-09,07:48,7,1,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+658,2024-01-25,04:47,4,1,"Hitech City",Bike,Major,2,Clear,Weekday
+659,2023-11-20,13:36,13,11,"Hitech City",Bike,Fatal,3,Rainy,Weekday
+660,2023-02-09,18:39,18,2,Secunderabad,Bike,Fatal,3,Clear,Weekday
+661,2023-10-11,10:19,10,10,Dilsukhnagar,Car,Fatal,3,Fog,Weekday
+662,2023-06-05,18:51,18,6,Madhapur,Truck,Minor,1,Clear,Weekday
+663,2023-08-19,19:16,19,8,Ameerpet,Car,Major,2,Clear,Weekend
+664,2024-09-07,07:45,7,9,"LB Nagar",Auto,Major,2,Clear,Weekend
+665,2023-09-16,09:01,9,9,Ameerpet,Bike,Minor,1,Clear,Weekend
+666,2023-05-04,18:52,18,5,Gachibowli,Bike,Minor,1,Fog,Weekday
+667,2024-04-29,20:51,20,4,Dilsukhnagar,Bike,Major,2,Clear,Weekday
+668,2024-04-28,02:13,2,4,Gachibowli,Truck,Minor,1,Rainy,Weekend
+669,2023-05-21,09:17,9,5,Ameerpet,Bus,Minor,1,Clear,Weekend
+670,2023-11-24,10:53,10,11,Secunderabad,Bus,Major,2,Clear,Weekday
+671,2023-04-09,23:06,23,4,Ameerpet,Auto,Minor,1,Rainy,Weekend
+672,2024-02-28,23:39,23,2,Kukatpally,Car,Minor,1,Clear,Weekday
+673,2024-12-16,22:04,22,12,Kukatpally,Bus,Minor,1,Clear,Weekday
+674,2024-09-29,22:31,22,9,Dilsukhnagar,Truck,Minor,1,Clear,Weekend
+675,2023-01-23,02:44,2,1,Dilsukhnagar,Truck,Minor,1,Rainy,Weekday
+676,2024-04-16,08:47,8,4,"LB Nagar",Car,Minor,1,Clear,Weekday
+677,2024-11-19,10:46,10,11,Secunderabad,Auto,Fatal,3,Rainy,Weekday
+678,2024-10-19,11:58,11,10,Kukatpally,Car,Minor,1,Clear,Weekend
+679,2024-12-08,19:05,19,12,"LB Nagar",Bike,Major,2,Clear,Weekend
+680,2024-06-13,17:56,17,6,Mehdipatnam,Car,Minor,1,Rainy,Weekday
+681,2024-06-20,00:49,0,6,"Hitech City",Truck,Major,2,Clear,Weekday
+682,2023-06-06,06:42,6,6,"LB Nagar",Truck,Minor,1,Clear,Weekday
+683,2024-06-08,02:34,2,6,Dilsukhnagar,Auto,Major,2,Clear,Weekend
+684,2023-11-16,15:23,15,11,"LB Nagar",Truck,Minor,1,Rainy,Weekday
+685,2023-03-10,12:07,12,3,Ameerpet,Truck,Minor,1,Rainy,Weekday
+686,2023-02-01,14:44,14,2,Madhapur,Car,Minor,1,Clear,Weekday
+687,2024-12-12,15:10,15,12,Secunderabad,Truck,Minor,1,Rainy,Weekday
+688,2024-01-28,09:50,9,1,Secunderabad,Auto,Major,2,Clear,Weekend
+689,2023-09-17,17:37,17,9,Gachibowli,Auto,Major,2,Clear,Weekend
+690,2023-07-31,00:30,0,7,Dilsukhnagar,Bike,Major,2,Fog,Weekday
+691,2023-08-23,16:19,16,8,Madhapur,Truck,Minor,1,Rainy,Weekday
+692,2023-08-08,19:00,19,8,Madhapur,Truck,Major,2,Clear,Weekday
+693,2023-12-16,13:25,13,12,Secunderabad,Truck,Major,2,Clear,Weekend
+694,2024-06-08,17:32,17,6,Gachibowli,Bus,Minor,1,Clear,Weekend
+695,2024-08-14,10:14,10,8,Dilsukhnagar,Bike,Minor,1,Rainy,Weekday
+696,2023-03-04,23:12,23,3,"LB Nagar",Bike,Major,2,Clear,Weekend
+697,2024-05-30,07:55,7,5,"LB Nagar",Bike,Minor,1,Fog,Weekday
+698,2023-08-14,19:03,19,8,Kukatpally,Car,Major,2,Fog,Weekday
+699,2023-09-09,11:06,11,9,Secunderabad,Auto,Minor,1,Clear,Weekend
+700,2024-05-16,01:56,1,5,Secunderabad,Bus,Major,2,Clear,Weekday
+701,2023-07-24,22:24,22,7,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+702,2023-08-03,16:47,16,8,"LB Nagar",Bus,Minor,1,Clear,Weekday
+703,2024-12-22,15:56,15,12,Madhapur,Bike,Minor,1,Clear,Weekend
+704,2024-05-23,22:31,22,5,"LB Nagar",Car,Fatal,3,Clear,Weekday
+705,2024-12-07,01:26,1,12,Gachibowli,Car,Minor,1,Clear,Weekend
+706,2024-08-18,07:31,7,8,"Hitech City",Bus,Minor,1,Clear,Weekend
+707,2023-09-02,20:49,20,9,Ameerpet,Truck,Minor,1,Rainy,Weekend
+708,2023-01-04,07:32,7,1,Mehdipatnam,Truck,Fatal,3,Fog,Weekday
+709,2023-09-28,23:12,23,9,"LB Nagar",Truck,Minor,1,Clear,Weekday
+710,2023-08-06,19:00,19,8,Dilsukhnagar,Car,Minor,1,Clear,Weekend
+711,2023-11-12,18:42,18,11,"LB Nagar",Car,Fatal,3,Fog,Weekend
+712,2023-10-30,13:17,13,10,Secunderabad,Auto,Minor,1,Clear,Weekday
+713,2023-06-28,03:05,3,6,"LB Nagar",Auto,Major,2,Clear,Weekday
+714,2023-03-28,11:54,11,3,Dilsukhnagar,Car,Minor,1,Clear,Weekday
+715,2024-12-06,14:45,14,12,"LB Nagar",Bus,Major,2,Clear,Weekday
+716,2024-11-22,05:24,5,11,Dilsukhnagar,Auto,Fatal,3,Rainy,Weekday
+717,2024-07-22,09:46,9,7,Mehdipatnam,Bike,Major,2,Clear,Weekday
+718,2023-04-30,05:14,5,4,Gachibowli,Bus,Minor,1,Clear,Weekend
+719,2024-08-22,19:15,19,8,Secunderabad,Bike,Minor,1,Rainy,Weekday
+720,2023-01-19,04:05,4,1,Kukatpally,Bike,Minor,1,Clear,Weekday
+721,2024-04-26,10:54,10,4,"LB Nagar",Car,Minor,1,Clear,Weekday
+722,2023-06-08,18:01,18,6,Dilsukhnagar,Truck,Minor,1,Fog,Weekday
+723,2023-12-20,08:43,8,12,"Hitech City",Truck,Minor,1,Clear,Weekday
+724,2024-06-01,22:27,22,6,Madhapur,Truck,Fatal,3,Clear,Weekend
+725,2024-02-23,07:37,7,2,Mehdipatnam,Truck,Major,2,Clear,Weekday
+726,2024-05-13,08:47,8,5,Madhapur,Car,Major,2,Clear,Weekday
+727,2024-11-06,11:24,11,11,Gachibowli,Car,Minor,1,Clear,Weekday
+728,2023-06-16,23:07,23,6,Madhapur,Bike,Minor,1,Clear,Weekday
+729,2023-06-28,02:38,2,6,Secunderabad,Bus,Minor,1,Clear,Weekday
+730,2024-06-26,00:54,0,6,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+731,2023-03-26,14:32,14,3,Gachibowli,Truck,Minor,1,Clear,Weekend
+732,2023-02-09,02:19,2,2,Madhapur,Truck,Minor,1,Clear,Weekday
+733,2023-03-10,22:27,22,3,Dilsukhnagar,Bus,Major,2,Clear,Weekday
+734,2024-02-21,14:39,14,2,Kukatpally,Truck,Minor,1,Clear,Weekday
+735,2024-02-28,07:14,7,2,Madhapur,Auto,Minor,1,Clear,Weekday
+736,2024-10-23,08:51,8,10,"Hitech City",Truck,Major,2,Clear,Weekday
+737,2024-02-29,04:41,4,2,Mehdipatnam,Auto,Major,2,Fog,Weekday
+738,2023-11-01,08:17,8,11,Ameerpet,Auto,Major,2,Fog,Weekday
+739,2023-03-07,22:26,22,3,Kukatpally,Bus,Fatal,3,Clear,Weekday
+740,2024-02-23,04:05,4,2,Madhapur,Car,Minor,1,Fog,Weekday
+741,2023-03-19,07:59,7,3,Secunderabad,Bus,Major,2,Clear,Weekend
+742,2023-07-02,00:47,0,7,Kukatpally,Auto,Minor,1,Clear,Weekend
+743,2024-01-06,11:16,11,1,"Hitech City",Car,Minor,1,Clear,Weekend
+744,2024-10-06,22:34,22,10,Secunderabad,Auto,Major,2,Clear,Weekend
+745,2023-01-21,21:19,21,1,Madhapur,Truck,Minor,1,Clear,Weekend
+746,2024-04-26,23:04,23,4,Mehdipatnam,Bus,Minor,1,Clear,Weekday
+747,2024-11-16,23:43,23,11,Ameerpet,Auto,Minor,1,Clear,Weekend
+748,2023-08-03,20:45,20,8,"Hitech City",Car,Minor,1,Rainy,Weekday
+749,2024-03-29,16:23,16,3,Kukatpally,Bus,Major,2,Rainy,Weekday
+750,2023-07-09,22:26,22,7,Kukatpally,Bike,Minor,1,Clear,Weekend
+751,2024-02-26,19:51,19,2,Mehdipatnam,Car,Minor,1,Clear,Weekday
+752,2023-07-04,22:31,22,7,Gachibowli,Auto,Major,2,Rainy,Weekday
+753,2023-11-20,14:57,14,11,Secunderabad,Bus,Fatal,3,Clear,Weekday
+754,2024-06-14,04:43,4,6,Gachibowli,Bus,Minor,1,Clear,Weekday
+755,2024-02-20,16:24,16,2,Ameerpet,Auto,Minor,1,Rainy,Weekday
+756,2023-02-11,01:41,1,2,Mehdipatnam,Bus,Major,2,Clear,Weekend
+757,2023-02-01,19:45,19,2,"LB Nagar",Car,Minor,1,Rainy,Weekday
+758,2023-09-30,07:49,7,9,Mehdipatnam,Bus,Minor,1,Fog,Weekend
+759,2024-08-05,06:55,6,8,Gachibowli,Truck,Major,2,Clear,Weekday
+760,2023-01-04,19:33,19,1,"LB Nagar",Car,Minor,1,Rainy,Weekday
+761,2023-10-20,01:11,1,10,Madhapur,Bike,Minor,1,Rainy,Weekday
+762,2024-06-13,12:23,12,6,Madhapur,Bike,Major,2,Clear,Weekday
+763,2024-07-20,04:13,4,7,"LB Nagar",Bus,Minor,1,Clear,Weekend
+764,2023-04-06,13:59,13,4,Gachibowli,Car,Major,2,Clear,Weekday
+765,2024-11-30,16:43,16,11,Secunderabad,Bike,Fatal,3,Clear,Weekend
+766,2024-12-06,15:07,15,12,Mehdipatnam,Bus,Minor,1,Rainy,Weekday
+767,2024-11-05,21:23,21,11,"LB Nagar",Bus,Minor,1,Clear,Weekday
+768,2024-08-10,20:50,20,8,Secunderabad,Bike,Minor,1,Clear,Weekend
+769,2023-11-06,17:17,17,11,"LB Nagar",Bike,Minor,1,Clear,Weekday
+770,2024-09-08,10:10,10,9,"LB Nagar",Bike,Major,2,Clear,Weekend
+771,2023-09-21,20:33,20,9,Mehdipatnam,Auto,Minor,1,Clear,Weekday
+772,2024-10-19,23:07,23,10,Gachibowli,Auto,Minor,1,Fog,Weekend
+773,2024-06-13,16:01,16,6,Ameerpet,Auto,Major,2,Clear,Weekday
+774,2023-07-02,18:34,18,7,Ameerpet,Bus,Minor,1,Clear,Weekend
+775,2024-05-18,03:25,3,5,Gachibowli,Auto,Fatal,3,Clear,Weekend
+776,2023-12-12,07:51,7,12,Madhapur,Car,Major,2,Clear,Weekday
+777,2023-11-11,10:14,10,11,Secunderabad,Auto,Minor,1,Clear,Weekend
+778,2023-07-28,15:18,15,7,Mehdipatnam,Bike,Major,2,Clear,Weekday
+779,2024-08-20,18:43,18,8,Madhapur,Bus,Major,2,Clear,Weekday
+780,2023-04-11,06:48,6,4,Mehdipatnam,Truck,Minor,1,Clear,Weekday
+781,2023-10-30,13:12,13,10,"LB Nagar",Car,Minor,1,Rainy,Weekday
+782,2024-09-05,00:12,0,9,Secunderabad,Bike,Minor,1,Clear,Weekday
+783,2023-09-28,00:04,0,9,Kukatpally,Bus,Minor,1,Clear,Weekday
+784,2024-02-22,17:13,17,2,Gachibowli,Car,Major,2,Clear,Weekday
+785,2023-06-20,07:17,7,6,Gachibowli,Bus,Major,2,Rainy,Weekday
+786,2024-10-15,07:30,7,10,"Hitech City",Truck,Minor,1,Clear,Weekday
+787,2024-12-07,10:50,10,12,"LB Nagar",Truck,Minor,1,Clear,Weekend
+788,2024-06-27,14:12,14,6,Dilsukhnagar,Car,Minor,1,Rainy,Weekday
+789,2023-03-29,22:22,22,3,"LB Nagar",Bus,Minor,1,Clear,Weekday
+790,2024-01-02,21:19,21,1,Madhapur,Car,Major,2,Clear,Weekday
+791,2024-02-22,04:40,4,2,"Hitech City",Bike,Minor,1,Clear,Weekday
+792,2024-04-21,14:48,14,4,Ameerpet,Truck,Minor,1,Rainy,Weekend
+793,2024-07-19,01:17,1,7,Dilsukhnagar,Auto,Minor,1,Clear,Weekday
+794,2024-03-20,09:44,9,3,Secunderabad,Car,Minor,1,Clear,Weekday
+795,2024-03-20,07:47,7,3,"LB Nagar",Truck,Minor,1,Clear,Weekday
+796,2023-11-29,18:54,18,11,Kukatpally,Auto,Fatal,3,Clear,Weekday
+797,2023-09-30,10:06,10,9,"LB Nagar",Car,Minor,1,Clear,Weekend
+798,2023-08-23,05:44,5,8,Ameerpet,Auto,Major,2,Clear,Weekday
+799,2023-04-16,19:45,19,4,"Hitech City",Car,Minor,1,Clear,Weekend
+800,2024-02-12,12:21,12,2,Mehdipatnam,Car,Fatal,3,Clear,Weekday
+801,2023-11-19,18:07,18,11,Mehdipatnam,Bus,Minor,1,Clear,Weekend
+802,2024-11-16,00:30,0,11,Ameerpet,Bike,Major,2,Clear,Weekend
+803,2024-11-25,14:18,14,11,"Hitech City",Truck,Minor,1,Clear,Weekday
+804,2024-02-15,04:55,4,2,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+805,2024-01-10,18:19,18,1,Gachibowli,Bike,Minor,1,Clear,Weekday
+806,2024-12-08,09:31,9,12,Dilsukhnagar,Bus,Minor,1,Clear,Weekend
+807,2024-03-12,03:57,3,3,Secunderabad,Auto,Minor,1,Clear,Weekday
+808,2023-10-31,03:59,3,10,Mehdipatnam,Auto,Minor,1,Rainy,Weekday
+809,2024-06-19,11:16,11,6,Secunderabad,Bike,Minor,1,Clear,Weekday
+810,2024-01-10,08:41,8,1,Kukatpally,Truck,Minor,1,Rainy,Weekday
+811,2023-09-23,21:13,21,9,"Hitech City",Auto,Minor,1,Clear,Weekend
+812,2024-06-25,13:30,13,6,Madhapur,Bike,Minor,1,Rainy,Weekday
+813,2024-02-07,18:39,18,2,Madhapur,Bus,Major,2,Clear,Weekday
+814,2023-03-27,01:03,1,3,Madhapur,Bike,Major,2,Clear,Weekday
+815,2023-05-14,01:28,1,5,Kukatpally,Car,Minor,1,Clear,Weekend
+816,2024-12-12,05:31,5,12,Gachibowli,Truck,Minor,1,Clear,Weekday
+817,2023-09-03,03:08,3,9,Dilsukhnagar,Car,Major,2,Clear,Weekend
+818,2024-09-23,12:03,12,9,Kukatpally,Auto,Major,2,Rainy,Weekday
+819,2023-08-14,04:13,4,8,Gachibowli,Bus,Minor,1,Clear,Weekday
+820,2024-09-04,10:44,10,9,Madhapur,Car,Minor,1,Clear,Weekday
+821,2023-07-22,00:57,0,7,"LB Nagar",Truck,Minor,1,Clear,Weekend
+822,2024-01-26,15:34,15,1,Madhapur,Bus,Major,2,Fog,Weekday
+823,2024-12-04,00:18,0,12,Kukatpally,Auto,Minor,1,Clear,Weekday
+824,2024-11-24,06:27,6,11,Gachibowli,Car,Minor,1,Clear,Weekend
+825,2023-01-05,03:15,3,1,Secunderabad,Bike,Minor,1,Rainy,Weekday
+826,2023-12-26,12:24,12,12,Madhapur,Car,Minor,1,Clear,Weekday
+827,2024-05-04,12:51,12,5,Mehdipatnam,Bike,Minor,1,Clear,Weekend
+828,2023-03-29,02:52,2,3,Madhapur,Car,Major,2,Clear,Weekday
+829,2023-06-15,14:52,14,6,"LB Nagar",Auto,Minor,1,Clear,Weekday
+830,2023-05-31,21:14,21,5,"LB Nagar",Car,Major,2,Clear,Weekday
+831,2023-05-27,19:30,19,5,Madhapur,Auto,Minor,1,Clear,Weekend
+832,2024-05-09,08:50,8,5,Gachibowli,Bike,Major,2,Fog,Weekday
+833,2024-12-21,15:30,15,12,Mehdipatnam,Bike,Major,2,Clear,Weekend
+834,2023-10-13,05:02,5,10,Kukatpally,Car,Minor,1,Clear,Weekday
+835,2023-10-09,12:30,12,10,Kukatpally,Bike,Minor,1,Rainy,Weekday
+836,2024-01-26,07:46,7,1,Madhapur,Bus,Minor,1,Clear,Weekday
+837,2024-02-06,08:56,8,2,Ameerpet,Auto,Major,2,Clear,Weekday
+838,2024-01-31,00:30,0,1,"Hitech City",Truck,Minor,1,Rainy,Weekday
+839,2023-12-30,23:17,23,12,"LB Nagar",Car,Minor,1,Clear,Weekend
+840,2023-04-26,11:56,11,4,Gachibowli,Bus,Minor,1,Rainy,Weekday
+841,2024-12-16,05:47,5,12,Dilsukhnagar,Car,Major,2,Clear,Weekday
+842,2023-06-11,06:26,6,6,Ameerpet,Bike,Minor,1,Clear,Weekend
+843,2023-01-26,02:20,2,1,Ameerpet,Bike,Major,2,Rainy,Weekday
+844,2023-12-29,18:29,18,12,Kukatpally,Truck,Major,2,Clear,Weekday
+845,2024-03-25,11:44,11,3,Mehdipatnam,Auto,Major,2,Clear,Weekday
+846,2024-08-04,20:13,20,8,Gachibowli,Auto,Major,2,Clear,Weekend
+847,2023-01-14,21:08,21,1,Ameerpet,Bus,Minor,1,Clear,Weekend
+848,2023-08-29,19:13,19,8,Secunderabad,Auto,Major,2,Clear,Weekday
+849,2024-08-12,19:16,19,8,Secunderabad,Bus,Major,2,Rainy,Weekday
+850,2024-07-20,17:02,17,7,Dilsukhnagar,Auto,Major,2,Clear,Weekend
+851,2023-05-28,08:23,8,5,"Hitech City",Auto,Minor,1,Clear,Weekend
+852,2024-03-21,20:05,20,3,"LB Nagar",Truck,Minor,1,Fog,Weekday
+853,2023-07-19,09:06,9,7,Kukatpally,Car,Major,2,Clear,Weekday
+854,2024-01-14,05:07,5,1,Mehdipatnam,Car,Minor,1,Clear,Weekend
+855,2024-11-09,02:13,2,11,Madhapur,Auto,Major,2,Rainy,Weekend
+856,2024-03-23,23:52,23,3,Secunderabad,Auto,Fatal,3,Clear,Weekend
+857,2024-07-19,05:21,5,7,Kukatpally,Car,Minor,1,Rainy,Weekday
+858,2023-12-07,16:25,16,12,Gachibowli,Truck,Minor,1,Clear,Weekday
+859,2024-03-12,10:49,10,3,Kukatpally,Truck,Major,2,Clear,Weekday
+860,2024-07-28,14:06,14,7,Madhapur,Bike,Minor,1,Clear,Weekend
+861,2024-10-23,20:20,20,10,Gachibowli,Truck,Minor,1,Fog,Weekday
+862,2023-09-19,05:36,5,9,Gachibowli,Car,Minor,1,Clear,Weekday
+863,2024-09-04,13:38,13,9,Dilsukhnagar,Bike,Major,2,Clear,Weekday
+864,2024-01-18,21:54,21,1,"LB Nagar",Car,Fatal,3,Clear,Weekday
+865,2023-07-21,18:59,18,7,Dilsukhnagar,Bike,Minor,1,Rainy,Weekday
+866,2023-09-20,01:24,1,9,Secunderabad,Bike,Major,2,Clear,Weekday
+867,2023-11-02,18:32,18,11,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+868,2023-07-26,05:24,5,7,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+869,2023-12-12,00:28,0,12,Gachibowli,Bus,Minor,1,Clear,Weekday
+870,2023-05-13,18:28,18,5,Ameerpet,Bus,Minor,1,Rainy,Weekend
+871,2024-08-26,20:19,20,8,Madhapur,Bus,Minor,1,Fog,Weekday
+872,2024-10-15,06:16,6,10,"Hitech City",Bike,Minor,1,Clear,Weekday
+873,2024-02-17,06:25,6,2,Mehdipatnam,Bike,Minor,1,Clear,Weekend
+874,2023-02-18,16:02,16,2,Madhapur,Car,Minor,1,Clear,Weekend
+875,2024-05-25,02:50,2,5,"LB Nagar",Truck,Minor,1,Fog,Weekend
+876,2024-03-09,22:27,22,3,Ameerpet,Bike,Minor,1,Clear,Weekend
+877,2023-06-03,01:37,1,6,Mehdipatnam,Auto,Minor,1,Rainy,Weekend
+878,2023-10-11,04:37,4,10,Secunderabad,Truck,Minor,1,Clear,Weekday
+879,2023-08-12,23:58,23,8,"LB Nagar",Truck,Minor,1,Clear,Weekend
+880,2023-04-17,17:55,17,4,Ameerpet,Bike,Minor,1,Clear,Weekday
+881,2024-08-02,18:36,18,8,Madhapur,Car,Minor,1,Clear,Weekday
+882,2024-05-07,02:06,2,5,Kukatpally,Auto,Major,2,Clear,Weekday
+883,2024-05-13,05:43,5,5,Gachibowli,Bike,Major,2,Clear,Weekday
+884,2023-01-18,12:23,12,1,Mehdipatnam,Bus,Minor,1,Clear,Weekday
+885,2024-06-06,23:38,23,6,Gachibowli,Truck,Minor,1,Clear,Weekday
+886,2024-01-19,15:17,15,1,Secunderabad,Bus,Minor,1,Clear,Weekday
+887,2023-02-15,23:17,23,2,Secunderabad,Bus,Minor,1,Clear,Weekday
+888,2023-10-17,06:44,6,10,"LB Nagar",Auto,Minor,1,Clear,Weekday
+889,2024-02-23,02:22,2,2,Madhapur,Auto,Major,2,Clear,Weekday
+890,2023-06-18,08:40,8,6,Mehdipatnam,Truck,Major,2,Fog,Weekend
+891,2023-11-15,01:22,1,11,Ameerpet,Bus,Major,2,Clear,Weekday
+892,2024-08-02,03:35,3,8,Mehdipatnam,Car,Minor,1,Clear,Weekday
+893,2024-07-04,08:33,8,7,Madhapur,Auto,Minor,1,Clear,Weekday
+894,2023-10-18,18:53,18,10,"LB Nagar",Car,Minor,1,Clear,Weekday
+895,2024-12-01,00:11,0,12,Kukatpally,Car,Minor,1,Clear,Weekend
+896,2023-08-21,14:06,14,8,Gachibowli,Car,Minor,1,Rainy,Weekday
+897,2023-12-15,09:49,9,12,Kukatpally,Bike,Fatal,3,Clear,Weekday
+898,2024-12-19,08:25,8,12,Gachibowli,Auto,Major,2,Rainy,Weekday
+899,2024-06-01,05:14,5,6,Gachibowli,Truck,Fatal,3,Clear,Weekend
+900,2024-03-08,02:55,2,3,Secunderabad,Bus,Minor,1,Rainy,Weekday
+901,2024-08-02,22:01,22,8,"LB Nagar",Bike,Minor,1,Clear,Weekday
+902,2024-08-29,02:43,2,8,Dilsukhnagar,Truck,Minor,1,Clear,Weekday
+903,2024-08-27,18:33,18,8,Gachibowli,Truck,Minor,1,Clear,Weekday
+904,2023-12-20,21:48,21,12,"Hitech City",Bike,Minor,1,Clear,Weekday
+905,2023-12-31,15:14,15,12,"Hitech City",Car,Fatal,3,Clear,Weekend
+906,2024-03-28,17:31,17,3,Mehdipatnam,Truck,Minor,1,Rainy,Weekday
+907,2024-08-24,04:30,4,8,Dilsukhnagar,Auto,Minor,1,Rainy,Weekend
+908,2024-11-13,00:39,0,11,"LB Nagar",Bus,Minor,1,Clear,Weekday
+909,2023-11-21,22:11,22,11,Madhapur,Car,Major,2,Clear,Weekday
+910,2023-12-04,20:12,20,12,"Hitech City",Auto,Minor,1,Clear,Weekday
+911,2024-12-09,09:06,9,12,Kukatpally,Truck,Minor,1,Fog,Weekday
+912,2024-11-06,06:19,6,11,Secunderabad,Car,Minor,1,Clear,Weekday
+913,2024-07-25,14:28,14,7,"Hitech City",Auto,Major,2,Rainy,Weekday
+914,2024-10-07,08:49,8,10,Secunderabad,Bus,Major,2,Clear,Weekday
+915,2023-04-18,05:38,5,4,Madhapur,Bike,Minor,1,Clear,Weekday
+916,2024-06-13,20:13,20,6,"LB Nagar",Bus,Major,2,Clear,Weekday
+917,2024-08-05,12:45,12,8,Gachibowli,Car,Minor,1,Rainy,Weekday
+918,2023-11-25,03:20,3,11,"Hitech City",Bus,Minor,1,Rainy,Weekend
+919,2024-04-22,00:54,0,4,Dilsukhnagar,Truck,Major,2,Clear,Weekday
+920,2023-08-24,01:12,1,8,Ameerpet,Bike,Minor,1,Clear,Weekday
+921,2024-05-25,07:26,7,5,Dilsukhnagar,Auto,Minor,1,Rainy,Weekend
+922,2024-04-11,15:09,15,4,Gachibowli,Auto,Minor,1,Clear,Weekday
+923,2024-10-18,18:06,18,10,Madhapur,Auto,Major,2,Fog,Weekday
+924,2023-10-21,07:33,7,10,Dilsukhnagar,Bus,Fatal,3,Rainy,Weekend
+925,2024-02-09,06:44,6,2,Gachibowli,Auto,Minor,1,Clear,Weekday
+926,2024-06-26,08:03,8,6,"Hitech City",Auto,Major,2,Clear,Weekday
+927,2023-10-01,02:03,2,10,Kukatpally,Bike,Minor,1,Clear,Weekend
+928,2024-03-22,13:05,13,3,Gachibowli,Truck,Major,2,Clear,Weekday
+929,2023-08-03,15:29,15,8,Mehdipatnam,Truck,Major,2,Clear,Weekday
+930,2023-02-28,13:09,13,2,Kukatpally,Bike,Minor,1,Rainy,Weekday
+931,2023-11-24,23:34,23,11,"LB Nagar",Bike,Major,2,Clear,Weekday
+932,2023-05-08,15:37,15,5,Dilsukhnagar,Car,Major,2,Clear,Weekday
+933,2023-08-12,20:42,20,8,Dilsukhnagar,Auto,Minor,1,Clear,Weekend
+934,2024-06-26,12:40,12,6,Madhapur,Car,Minor,1,Clear,Weekday
+935,2023-10-21,19:20,19,10,"Hitech City",Truck,Minor,1,Clear,Weekend
+936,2023-09-22,15:13,15,9,Kukatpally,Auto,Minor,1,Rainy,Weekday
+937,2023-10-26,19:35,19,10,"Hitech City",Truck,Minor,1,Clear,Weekday
+938,2024-08-17,09:27,9,8,Mehdipatnam,Bike,Minor,1,Clear,Weekend
+939,2023-04-29,22:42,22,4,Kukatpally,Car,Major,2,Rainy,Weekend
+940,2024-08-07,01:02,1,8,Kukatpally,Auto,Minor,1,Clear,Weekday
+941,2024-10-20,15:31,15,10,Dilsukhnagar,Bike,Minor,1,Clear,Weekend
+942,2024-10-25,19:13,19,10,Madhapur,Car,Minor,1,Clear,Weekday
+943,2023-07-23,18:01,18,7,Gachibowli,Bus,Major,2,Rainy,Weekend
+944,2023-04-08,04:44,4,4,Dilsukhnagar,Car,Major,2,Clear,Weekend
+945,2023-07-12,04:30,4,7,Ameerpet,Bus,Major,2,Rainy,Weekday
+946,2024-12-24,21:54,21,12,"LB Nagar",Truck,Minor,1,Fog,Weekday
+947,2024-08-04,17:29,17,8,Ameerpet,Car,Minor,1,Rainy,Weekend
+948,2024-04-11,14:08,14,4,Dilsukhnagar,Bike,Minor,1,Clear,Weekday
+949,2024-03-17,20:57,20,3,Dilsukhnagar,Bike,Major,2,Clear,Weekend
+950,2023-11-07,01:09,1,11,Kukatpally,Auto,Major,2,Clear,Weekday
+951,2023-03-11,17:40,17,3,Kukatpally,Truck,Major,2,Clear,Weekend
+952,2023-11-27,00:25,0,11,Gachibowli,Bus,Minor,1,Clear,Weekday
+953,2023-03-18,07:58,7,3,Kukatpally,Bus,Minor,1,Clear,Weekend
+954,2024-08-21,16:12,16,8,Dilsukhnagar,Bus,Minor,1,Clear,Weekday
+955,2023-07-15,23:19,23,7,Mehdipatnam,Auto,Major,2,Clear,Weekend
+956,2023-01-30,20:05,20,1,"LB Nagar",Car,Major,2,Rainy,Weekday
+957,2023-12-21,18:26,18,12,Ameerpet,Car,Minor,1,Rainy,Weekday
+958,2023-07-15,12:59,12,7,Gachibowli,Car,Minor,1,Clear,Weekend
+959,2024-08-01,14:55,14,8,"Hitech City",Bike,Minor,1,Clear,Weekday
+960,2023-12-07,22:21,22,12,"LB Nagar",Truck,Minor,1,Clear,Weekday
+961,2024-08-11,03:02,3,8,Ameerpet,Car,Minor,1,Clear,Weekend
+962,2023-05-17,09:51,9,5,"Hitech City",Auto,Major,2,Clear,Weekday
+963,2023-05-27,18:09,18,5,Ameerpet,Bus,Major,2,Fog,Weekend
+964,2024-08-17,16:45,16,8,Gachibowli,Bus,Minor,1,Rainy,Weekend
+965,2023-03-18,00:50,0,3,Mehdipatnam,Car,Minor,1,Clear,Weekend
+966,2024-12-02,20:52,20,12,Gachibowli,Bus,Minor,1,Clear,Weekday
+967,2023-01-04,01:13,1,1,Mehdipatnam,Bike,Minor,1,Rainy,Weekday
+968,2024-11-05,10:25,10,11,Kukatpally,Truck,Minor,1,Clear,Weekday
+969,2023-04-13,13:24,13,4,Mehdipatnam,Auto,Major,2,Clear,Weekday
+970,2023-12-16,07:09,7,12,"Hitech City",Bus,Major,2,Clear,Weekend
+971,2024-01-17,09:46,9,1,Secunderabad,Auto,Minor,1,Rainy,Weekday
+972,2023-03-03,08:21,8,3,Kukatpally,Auto,Major,2,Clear,Weekday
+973,2023-04-15,02:55,2,4,Dilsukhnagar,Bus,Minor,1,Clear,Weekend
+974,2023-06-12,02:47,2,6,Gachibowli,Bike,Minor,1,Clear,Weekday
+975,2023-04-05,19:17,19,4,Secunderabad,Auto,Major,2,Rainy,Weekday
+976,2024-10-19,02:05,2,10,Gachibowli,Auto,Major,2,Clear,Weekend
+977,2024-12-25,04:47,4,12,Mehdipatnam,Truck,Major,2,Clear,Weekday
+978,2023-12-03,02:18,2,12,"Hitech City",Bike,Minor,1,Rainy,Weekend
+979,2024-08-24,04:44,4,8,Madhapur,Car,Minor,1,Clear,Weekend
+980,2024-03-24,03:47,3,3,"Hitech City",Bus,Major,2,Fog,Weekend
+981,2023-02-26,15:47,15,2,Gachibowli,Auto,Minor,1,Fog,Weekend
+982,2023-10-02,04:06,4,10,Ameerpet,Bus,Minor,1,Clear,Weekday
+983,2024-10-04,13:20,13,10,Mehdipatnam,Truck,Fatal,3,Clear,Weekday
+984,2024-06-04,08:33,8,6,Kukatpally,Truck,Major,2,Clear,Weekday
+985,2024-07-08,15:35,15,7,Gachibowli,Auto,Minor,1,Rainy,Weekday
+986,2023-10-10,05:32,5,10,"Hitech City",Bike,Minor,1,Clear,Weekday
+987,2024-02-18,08:22,8,2,"Hitech City",Truck,Minor,1,Rainy,Weekend
+988,2023-11-24,06:17,6,11,Kukatpally,Car,Major,2,Clear,Weekday
+989,2023-09-14,13:56,13,9,Ameerpet,Truck,Fatal,3,Rainy,Weekday
+990,2024-09-15,14:54,14,9,Madhapur,Car,Minor,1,Clear,Weekend
+991,2024-03-21,05:47,5,3,Mehdipatnam,Bike,Minor,1,Clear,Weekday
+992,2024-02-28,08:49,8,2,"LB Nagar",Bike,Minor,1,Rainy,Weekday
+993,2023-10-27,19:20,19,10,Dilsukhnagar,Auto,Minor,1,Rainy,Weekday
+994,2024-12-27,18:55,18,12,Mehdipatnam,Bike,Major,2,Clear,Weekday
+995,2024-05-21,05:10,5,5,Secunderabad,Auto,Major,2,Clear,Weekday
+996,2024-11-30,23:30,23,11,"Hitech City",Truck,Minor,1,Clear,Weekend
+997,2023-02-08,00:27,0,2,"Hitech City",Auto,Minor,1,Clear,Weekday
+998,2023-11-09,13:53,13,11,Mehdipatnam,Car,Minor,1,Rainy,Weekday
+999,2024-02-07,22:22,22,2,Madhapur,Bus,Major,2,Fog,Weekday
+1000,2023-12-08,10:41,10,12,"Hitech City",Truck,Minor,1,Clear,Weekday
